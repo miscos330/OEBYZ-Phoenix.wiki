@@ -1,0 +1,21 @@
+**凤凰计划 Wiki**（v30.2）
+
+- [[首页|Home]]
+- [[安装与加载顺序]]
+- [[剧本与纪元]]
+- [[东罗马玩法]]
+- [[子模组说明]]
+- [[常见问题与排查]]
+- [[更新日志]]
+- [[致谢与许可]]
+
+**English**
+
+- [[Home|Home-en]]
+- [[Installation|Installation-en]]
+
+**链接**
+
+- [创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3667460405)
+- [下载 / Releases](https://github.com/miscos330/OEBYZ-Phoenix/releases)
+- [反馈 / Issues](https://github.com/miscos330/OEBYZ-Phoenix/issues)
