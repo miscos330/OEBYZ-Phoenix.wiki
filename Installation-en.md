@@ -1,4 +1,4 @@
-> Applies to **v30.2** (EU5 1.4.9)　|　[中文](安装与加载顺序)
+> Applies to **v40.0** (EU5 1.4.9)　|　[中文](安装与加载顺序)
 
 ## Installing
 
@@ -6,13 +6,15 @@
 
 **Manual install:**
 
-1. Download the archives from [GitHub Releases](https://github.com/miscos330/OEBYZ-Phoenix/releases/tag/v30.2). You can check them against `SHA256SUMS_v30.2.txt` on the same page.
+1. Download the archives from [GitHub Releases](https://github.com/miscos330/OEBYZ-Phoenix/releases/tag/v40.0). You can check them against `SHA256SUMS_v40.0.txt` on the same page.
 2. Extract them into `Documents\Paradox Interactive\Europa Universalis V\mod\`.
 3. Enable them in a playset in the order below.
 
-GitHub has archives for the main mod, All-Eras, 1453 Fourth Rome, The Fallen Eagle, the three map styles and the National Destinies compatibility bridge. **National Destinies Deep Integration** and **Glorp UI 1.4.9 Adaptation** are on the Workshop only.
+GitHub has archives for the main mod, All-Eras (Fourth Rome included), The Fallen Eagle, the three map styles and the National Destinies compatibility bridge. **National Destinies Deep Integration** and **Glorp UI 1.4.9 Adaptation** are on the Workshop only.
 
-> v30.2 is **not** compatible with saves from earlier versions.
+> v40.0 is **not** compatible with saves from earlier versions.
+>
+> From v40.0, Fourth Rome is part of All-Eras. If you subscribed to the old "1453 Fourth Rome" (3845210560), unsubscribe and do not enable it with v40.0.
 
 ## Load order
 
@@ -22,11 +24,10 @@ Items higher in the playset load first. Place every submod you use **after** the
 |---:|---|---|
 | — | Descriptions for Every Tile / Every Historical Character (if used) | **Above** the main mod |
 | 1 | Project Phoenix main mod ([3667460405](https://steamcommunity.com/sharedfiles/filedetails/?id=3667460405)) | Already includes Descriptions Expanded. **Don't subscribe to it separately.** |
-| 2 | All-Eras Historical Bookmarks ([3844848618](https://steamcommunity.com/sharedfiles/filedetails/?id=3844848618)) | Optional; can also run on its own |
-| 3 | 1453 Fourth Rome ([3845210560](https://steamcommunity.com/sharedfiles/filedetails/?id=3845210560)) | Optional; **needs 1 and 2 above it** |
-| 4 | National Destinies Deep Integration ([3845632867](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632867)) **or** ND Compatibility Bridge ([3845632818](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632818)) | Optional; use only one of the two |
-| 5 | Map Beautification A / B / C ([3845632643](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632643), [3845632683](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632683), [3845632746](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632746)) | Optional; **pick one** |
-| 6 | Glorp UI 1.4.9 Adaptation ([3845632981](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632981)) | Optional; **always last** |
+| 2 | All-Eras Historical Bookmarks ([3844848618](https://steamcommunity.com/sharedfiles/filedetails/?id=3844848618)) | Optional, includes Fourth Rome; can also run on its own |
+| 3 | National Destinies Deep Integration ([3845632867](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632867)) **or** ND Compatibility Bridge ([3845632818](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632818)) | Optional; use only one of the two |
+| 4 | Map Beautification A / B / C ([3845632643](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632643), [3845632683](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632683), [3845632746](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632746)) | Optional; **pick one** |
+| 5 | Glorp UI 1.4.9 Adaptation ([3845632981](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632981)) | Optional; **always last** |
 
 ### National Destinies: choose one
 
@@ -36,7 +37,7 @@ Items higher in the playset load first. Place every submod you use **after** the
 ### Standalone packages
 
 - **All-Eras** can be used without the main mod.
-- **The Fallen Eagle 361–768** ([3845632550](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632550)) is a standalone overhaul. Run it on its own, without the main mod, All-Eras or Fourth Rome. The map styles and the Glorp UI adaptation can be added.
+- **The Fallen Eagle 361–768** ([3845632550](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632550)) is a standalone overhaul. Run it on its own, without the main mod or All-Eras. The map styles and the Glorp UI adaptation can be added.
 
 ## Compatibility
 
