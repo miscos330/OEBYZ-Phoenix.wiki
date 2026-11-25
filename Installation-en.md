@@ -1,7 +1,5 @@
 > Applies to **v30.2** (EU5 1.4.9)　|　[中文](安装与加载顺序)
 
-# Installation and Load Order
-
 ## Installing
 
 **Steam Workshop (recommended):** subscribe to the items you want, enable them in a launcher playset, and order them as shown below.
