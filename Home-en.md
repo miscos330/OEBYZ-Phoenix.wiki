@@ -22,7 +22,7 @@ Project Phoenix is an Eastern Roman and pan-Eurasian overhaul for Europa Univers
 ## Pages
 
 - [Installation and load order](Installation-en)
-- The other pages are in Chinese for now: [[剧本与纪元]] (start dates), [[东罗马玩法]] (playing Rome), [[子模组说明]] (submods), [[常见问题与排查]] (FAQ), [[更新日志]] (changelog), [[致谢与许可]] (credits and licence).
+- The other pages are in Chinese for now: [[剧本与纪元]] (start dates), [[古典晚期开局]] / [[中世开局]] / [[近世开局]] (featured countries of every start), [[局势总览]] (all situations), [[各国使命树]] (country mission trees), [[东罗马玩法]] (playing Rome), [[第四罗马]] (the Fourth Rome), [[子模组说明]] (submods), [[常见问题与排查]] (FAQ), [[更新日志]] (changelog), [[致谢与许可]] (credits and licence).
 
 ## Feedback
 
