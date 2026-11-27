@@ -1,4 +1,4 @@
-> Applies to **v60.0** (EU5 1.4.9) | [中文](征服者远征与历史决战) | [English Home](Home-en)
+> Applies to **v70.0** (EU5 1.4.9) | [中文](征服者远征与历史决战) | [English Home](Home-en)
 
 # Conqueror Expeditions and Decisive Wars
 

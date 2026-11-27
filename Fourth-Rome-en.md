@@ -1,4 +1,4 @@
-> Applies to **v60.0** (EU5 1.4.9) | [中文](第四罗马) | [English Home](Home-en)
+> Applies to **v70.0** (EU5 1.4.9) | [中文](第四罗马) | [English Home](Home-en)
 
 # Fourth Rome: Exodus to the New World
 

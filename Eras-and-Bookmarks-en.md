@@ -1,4 +1,4 @@
-> Applies to **v60.0** (EU5 1.4.9) | [中文](剧本与纪元) | [English Home](Home-en)
+> Applies to **v70.0** (EU5 1.4.9) | [中文](剧本与纪元) | [English Home](Home-en)
 
 # Eras and Bookmarks (361–1821)
 

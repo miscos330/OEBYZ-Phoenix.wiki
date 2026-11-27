@@ -1,4 +1,4 @@
-**凤凰计划 Wiki**（v60.0）
+**凤凰计划 Wiki**（v70.0）
 
 - [[首页|Home]]
 - [[安装与加载顺序]]
@@ -8,6 +8,7 @@
   - [[近世开局]]
   - [[局势总览]]
   - [[征服者远征与历史决战]]
+  - [[v70.0新机制：全时代民族宗教演进、45条任务树、532与1204大修及全模组事件链]]
   - [[v60.0新机制：律法瘦身、丝路南洋非洲、蒙古宗藩与13条旗舰任务树]]
   - [[v55.0新机制：历史宗教、532重做与动态战争]]
 - [[东罗马玩法]]
@@ -26,6 +27,7 @@
 - [[Playing Eastern Rome|Playing-Eastern-Rome-en]]
 - [[Fourth Rome|Fourth-Rome-en]]
 - [[Conqueror Expeditions & Decisive Wars|Conqueror-Expeditions-and-Decisive-Wars-en]]
+- [[v70.0 New Mechanics & Overhauls|v70-New-Mechanics-en]]
 - [[Historical Religions & New Mechanics|Historical-Religions-and-New-Mechanics-en]]
 - [[Official Submods|Official-Submods-en]]
 - [[FAQ & Troubleshooting|FAQ-and-Troubleshooting-en]]

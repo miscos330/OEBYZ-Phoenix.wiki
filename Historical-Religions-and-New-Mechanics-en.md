@@ -1,4 +1,4 @@
-> Applies to **v60.0** (EU5 1.4.9) | [中文](v55.0新机制：历史宗教、532重做与动态战争) | [English Home](Home-en)
+> Applies to **v70.0** (EU5 1.4.9) | [中文](v55.0新机制：历史宗教、532重做与动态战争) | [English Home](Home-en)
 
 # Historical Religions and New Mechanics (v55.0–v60.0)
 

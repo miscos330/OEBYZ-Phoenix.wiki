@@ -1,4 +1,4 @@
-> Applies to **v60.0** (EU5 1.4.9) | [中文](常见问题与排查) | [English Home](Home-en)
+> Applies to **v70.0** (EU5 1.4.9) | [中文](常见问题与排查) | [English Home](Home-en)
 
 # FAQ and Troubleshooting
 
