@@ -1,4 +1,4 @@
-> Applies to **v50.0** (EU5 1.4.9)　|　[中文](安装与加载顺序)
+> Applies to **v55.0** (EU5 1.4.9)　|　[中文](安装与加载顺序)
 
 ## Installing
 
@@ -6,15 +6,15 @@
 
 **Manual install:**
 
-1. Download the archives from [GitHub Releases](https://github.com/miscos330/OEBYZ-Phoenix/releases/tag/v50.0). You can check them against `SHA256SUMS_v50.0.txt` on the same page.
+1. Download the archives from [GitHub Releases](https://github.com/miscos330/OEBYZ-Phoenix/releases/tag/v55.0). You can check them against `SHA256SUMS_v55.0.txt` on the same page.
 2. Extract them into `Documents\Paradox Interactive\Europa Universalis V\mod\`.
 3. Enable them in a playset in the order below.
 
 GitHub has archives for the main mod, Chronicles of All Eras (Fourth Rome and The Fallen Eagle included), the three map styles and the National Destinies compatibility bridge. **National Destinies Deep Integration** and **Glorp UI 1.4.9 Adaptation** are on the Workshop only.
 
-> v50.0 is **not** compatible with saves from earlier versions.
+> v55.0 is **not** compatible with saves from earlier versions.
 >
-> From v48.0, The Fallen Eagle is part of Chronicles of All Eras (Fourth Rome joined in v40.0). If you subscribed to the old "The Fallen Eagle 361–768" (3845632550) or "1453 Fourth Rome" (3845210560), unsubscribe and do not enable them with v50.0.
+> From v48.0, The Fallen Eagle is part of Chronicles of All Eras (Fourth Rome joined in v40.0). If you subscribed to the old "The Fallen Eagle 361–768" (3845632550) or "1453 Fourth Rome" (3845210560), unsubscribe and do not enable them with v55.0.
 
 ## Load order
 
@@ -27,7 +27,8 @@ Items higher in the playset load first. Place every submod you use **after** the
 | 2 | Chronicles of All Eras ([3844848618](https://steamcommunity.com/sharedfiles/filedetails/?id=3844848618)) | Optional, includes Fourth Rome and The Fallen Eagle; can also run on its own |
 | 3 | National Destinies Deep Integration ([3845632867](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632867)) **or** ND Compatibility Bridge ([3845632818](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632818)) | Optional; use only one of the two |
 | 4 | Map Beautification A / B / C ([3845632643](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632643), [3845632683](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632683), [3845632746](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632746)) | Optional; **pick one** |
-| 5 | Glorp UI 1.4.9 Adaptation ([3845632981](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632981)) | Optional; **always last** |
+| 5 | Project Phoenix Soundtrack OST ([3846593343](https://steamcommunity.com/sharedfiles/filedetails/?id=3846593343)) | Optional; 60 symphonic tracks, checksum-safe, runs standalone |
+| 6 | Glorp UI 1.4.9 Adaptation ([3845632981](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632981)) | Optional; **always last** |
 
 ### National Destinies: choose one
 
