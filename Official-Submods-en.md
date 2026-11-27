@@ -1,0 +1,138 @@
+> Applies to **v60.0** (EU5 1.4.9) | [中文](子模组说明) | [English Home](Home-en)
+
+# Official Submods and Game Rules
+
+For step-by-step installation instructions and example playsets, see [Installation and Load Order](Installation-en).
+
+---
+
+## 1. All 9 Active Public Workshop Items
+
+Place every enabled submod **below** the Project Phoenix main mod in the exact order listed in [Installation](Installation-en). Skip any optional pack you do not use.
+
+| Item | Steam Workshop ID | GitHub Manual Zip | Dependencies / Notes |
+|---|---|---|---|
+| **Project Phoenix Main Mod** | [3667460405](https://steamcommunity.com/sharedfiles/filedetails/?id=3667460405) | Yes | Built-in *Descriptions Expanded* (do not subscribe separately) |
+| **Chronicles of All Eras** *(incl. Fourth Rome & The Fallen Eagle)* | [3844848618](https://steamcommunity.com/sharedfiles/filedetails/?id=3844848618) | Yes | Runs standalone with vanilla EU5 or below Main Mod |
+| **National Destinies Deep Integration** | [3845632867](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632867) | Workshop only | Requires Main Mod; do **not** combine with standalone ND or Bridge |
+| **National Destinies Compatibility Bridge** | [3845632818](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632818) | Yes | Requires Main Mod + Workshop *National Destinies* (`3668193813`) |
+| **Map Beautification A — Classic Cartography** | [3845632643](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632643) | Yes | Optional; **pick one** of A / B / C |
+| **Map Beautification B — High-Contrast Political** | [3845632683](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632683) | Yes | Optional; **pick one** of A / B / C |
+| **Map Beautification C — Imperial Parchment** | [3845632746](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632746) | Yes | Optional; **pick one** of A / B / C |
+| **Project Phoenix Soundtrack OST** | [3846593343](https://steamcommunity.com/sharedfiles/filedetails/?id=3846593343) | Workshop only | 60 symphonic tracks; runs standalone; **multiplayer checksum-safe** |
+| **Glorp UI 1.4.9 Phoenix Edition** | [3845632981](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632981) | Workshop only | Optional; **always load last**; do not combine with original Glorp UI |
+
+### Retired Items (Unsubscribe — Do Not Enable)
+
+| Retired Item | Workshop ID | Status |
+|---|---|---|
+| *The Fallen Eagle 361–768* | [3845632550](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632550) | Merged into *Chronicles of All Eras* (`3844848618`) in v48.0. **Unsubscribe.** |
+| *1453 Fourth Rome* | [3845210560](https://steamcommunity.com/sharedfiles/filedetails/?id=3845210560) | Merged into *Chronicles of All Eras* (`3844848618`) in v40.0. **Unsubscribe.** |
+
+---
+
+## 2. Submod Breakdown
+
+### Chronicles of All Eras (`3844848618`)
+
+Unified 12-bookmark package spanning **361–1821** (Late Antiquity: 361, 395, 476, 532, 632, 768; Medieval to Early Modern: 1204, 1337, 1444, 1648, 1776, 1821). Switch between both tabs at the top of the bookmark screen. Runs standalone with vanilla EU5 or below the Main Mod.
+
+- CK3-style theater selection across 32 oil-painted regional bookmarks, custom dynastic ruler portraits, and 3D historical figures.
+- 355 era-calibrated country profiles, 492 pre-1337 advances, 9 historical religions (with v57.0 pantheons, holy sites, and Ecumenical Councils), 10 flagship chapter mission trees (v58.0), and 100% custom situation UI panels.
+- Includes **Fourth Rome** (merged v40.0) and **The Fallen Eagle** (merged v48.0).
+
+See [Eras and Bookmarks](Eras-and-Bookmarks-en) and [Fourth Rome](Fourth-Rome-en).
+
+![Fourth Rome decision (v30.2 screenshot)](images/g09_13_1453_fourth_rome_decision.jpg)
+
+### National Destinies: Deep Integration vs. Compatibility Bridge
+
+Choose **only one** option if you want National Destinies:
+
+- **Deep Integration (`3845632867`):** Licensed all-in-one bundle containing *National Destinies* (`3668193813`) and its Chinese localization (`3744757513`), synchronized with Project Phoenix's 11 flagship formables. Load directly after the Main Mod and do **not** enable the standalone mod or the Bridge.
+- **Compatibility Bridge (`3845632818`):** Lightweight patch for players subscribed to the standalone Workshop *National Destinies* (`3668193813`). Contains zero upstream files. Order: Main Mod → National Destinies → *(optional Chinese loc `3744757513`)* → Compatibility Bridge → *(Glorp UI last)*.
+
+### Map Beautification A / B / C (Pick One)
+
+Three pure visual map palettes—**Classic Cartography** (`3845632643`), **High-Contrast Political** (`3845632683`), and **Imperial Parchment** (`3845632746`):
+
+- Zero shader edits;
+- Two live overlay map modes included in each pack;
+- Compatible with vanilla EU5 or any Project Phoenix combination.
+
+Enable **at most one** map style at a time.
+
+![Imperial Parchment map style](images/g12_12_1453_lobby_parchment_map.jpg)
+
+### Project Phoenix Soundtrack OST (`3846593343`)
+
+**60 Roman symphonic and Mediterranean tracks (~148 minutes)** integrated seamlessly into EU5's dynamic music rotation while keeping **every vanilla track intact**. Runs standalone or with the entire Project Phoenix suite.
+
+- **Track Breakdown:** 14 war cues (*The Raising of the Standard*, *Huns Pts. 1–4*, *War Cry*, etc.), 37 peace and imperial suites (*The Queen of Cities*, *Augustus*, *Theodosius I*, *Born in the Purple*, and Mediterranean / Silk Road pieces), and 19 Byzantine court and chant tracks (weighted to play roughly one-third of the time for Byzantine-culture realms). Loudness-matched across all 60 tracks; new music accounts for roughly 40% of war and peace rotation.
+- **Audio Setup:** Set EU5's in-game music mode to **Dynamic - All**. New tracks do not appear as rows in the in-game music player list, but clicking **Next Track** skips cleanly into them.
+- **Multiplayer Checksum-Safe:** All files reside strictly inside `loading_screen/`, leaving the multiplayer checksum completely unchanged.
+- **Compatibility:** Do not combine with other mods that alter vanilla dynamic music playlists (such as *EU4 Soundtrack for EU5*).
+- **Licensing:** Tracks 01–42 are used with formal permission from *The Fallen Eagle* (`2243307127`); Tracks 43–54 come from the *0 A.D.* Official Soundtrack (Omri Lahav / Wildfire Games, **CC BY-SA 3.0**); Tracks 55–60 come from Kevin MacLeod (**CC BY 4.0**), Scott Buckley (**CC BY 4.0**), and Emilio Villalba & Sara Marina (**CC BY 3.0**). See [Credits and Licenses](Credits-and-Licenses-en) and `third_party/OST_LICENSES.md` inside the OST submod.
+
+### Glorp UI 1.4.9 Phoenix Edition (`3845632981`)
+
+Licensed adaptation of *Glorp UI* (`3601047146`) built specifically for EU5 1.4.9 and Project Phoenix:
+
+- Streamlined top bar and quick-navigation dock integration;
+- Widened Celestial Secretariat decision headers;
+- Zero observer-mode error spam and full v56.0 `single_unit_window.gui` unit-ability input-action support.
+
+**Always place last in your playset**, and never enable it alongside the original Workshop *Glorp UI*.
+
+---
+
+## 3. Recommended Load Order Quick Reference
+
+| # | Mod | Notes |
+|---:|---|---|
+| — | *Descriptions for Every Tile* / *Every Historical Character* (optional) | Place **above** Main Mod |
+| 1 | Project Phoenix Main Mod (`3667460405`) | Includes *Descriptions Expanded* |
+| 2 | Chronicles of All Eras (`3844848618`) | Optional; runs standalone |
+| 3 | National Destinies Deep Integration (`3845632867`) **or** Bridge (`3845632818`) | Optional; pick one |
+| 4 | Map Beautification A / B / C (`3845632643` / `3845632683` / `3845632746`) | Optional; pick one |
+| 5 | Project Phoenix Soundtrack OST (`3846593343`) | Optional; checksum-safe |
+| 6 | Glorp UI 1.4.9 Phoenix Edition (`3845632981`) | Optional; **always last** |
+
+---
+
+## Main Mod Game Rules
+
+Project Phoenix exposes a comprehensive suite of lobby **Game Rules** before starting a campaign:
+
+### Core 19 Main Mod Rules (`oe_game_rules.txt`)
+
+1. **Historical & Alt-History Pace** — control event and alternate-history frequency.
+2. **Golden Horde Fragmentation** — tune the depth of the Great Troubles of Jochi.
+3. **AI Great Yuan Restoration Assist** — balance AI Yuan survival vs. Red Turban victory.
+4. **Rus' Player & AI Balance** — tune Muscovy/Novgorod pacing.
+5. **Silk Road Twin Phoenix Linkage** — toggle cross-Eurasian Rome–East Asia synergy.
+6. **Classical Roman Praetorian Prefectures** — toggle Late Roman prefecture administration.
+7. **Theme Fiscal Depth** — adjust Byzantine Theme economy complexity.
+8. **Quick Navigation Bar Default** — show or hide the Phoenix Command Dock at start.
+9. **Imperial Entropy Anti-Snowball Engine** — tune late-game overextension pressure.
+10. **12-Major Dynamic Anti-Hegemon AI** — adjust coalition counter-balancing among great powers.
+11. **Alliance Expiry Guarantee Downgrade** — toggle vanilla alliance-to-guarantee behavior.
+12. **Dynamic Institution Origins & Eurasian Catalysis** — allow non-European institution cradles.
+13. **Fourth Rome — Nova Elysia** — configure Exodus trigger mode (requires *Chronicles of All Eras*).
+14. **Historic Crises (Little Ice Age & Silver Tide)** — set 16th–17th-century global crisis intensity.
+15. **Early Modern Epidemics (Levantine Plague & Camp Fever)** — tune regional outbreaks.
+16. **Observer Yearly Data Export (Testing)** — diagnostic telemetry for automated testing.
+17. **Four New Theatres (Persia, India, Japan and Korea, Western Europe)** — configure regional arc depth.
+18. **Eurasian Concert, Epic AI Personalities & Contextual Music** — tune grand-campaign diplomacy and AI personalities.
+19. **Cultural Assimilation & Religious Conversion Pace** — set cultural and religious conversion tempo.
+
+### Additional Feature & Chronicles Rules
+
+- **Dynamic Wars: Provincial Capital Instant Seizure** (`oe_v55_gr_main_dynamic_province_seizure` / `oe_v55_gr_dynamic_province_seizure`): Default *Provincial Capital Flip*; switchable to *Classic Single-Location Flip* or *Disabled*.
+- **Dynamic Historical Toponyms** (`oe_rule_v495_dynamic_toponyms`): Toggle dynamic Greek & multi-civilization city renaming.
+- **v49 Hub Rules:** *Alt-History Scale*, *Historical Easter Eggs*, *Endgame Crisis & Boss*, *World Megaprojects & Great Persons*, and *Dynastic Ruler Portraits*.
+- **Chronicles Opt-In IF Universe Rules (Default OFF):** *Austral-Song*, *Heirs of Ariq Böke*, *Eternal Zheng He*, *1307 Templar Exile*, *1311 New Mali*, *1444 Granada Brazil*, *Classical Last Eagles (Syagrius/Arthur)*, *Peroz III Tang Persian Protectorate*, and *1821 Bonapartist Empire of the Gulf*.
+
+---
+
+Made by: 寐夜空灵, miscos330

@@ -1,4 +1,4 @@
-**凤凰计划 Wiki**（v55.0）
+**凤凰计划 Wiki**（v60.0）
 
 - [[首页|Home]]
 - [[安装与加载顺序]]
@@ -8,6 +8,7 @@
   - [[近世开局]]
   - [[局势总览]]
   - [[征服者远征与历史决战]]
+  - [[v60.0新机制：律法瘦身、丝路南洋非洲、蒙古宗藩与13条旗舰任务树]]
   - [[v55.0新机制：历史宗教、532重做与动态战争]]
 - [[东罗马玩法]]
 - [[第四罗马]]
@@ -21,9 +22,17 @@
 
 - [[Home|Home-en]]
 - [[Installation|Installation-en]]
+- [[Eras & Bookmarks|Eras-and-Bookmarks-en]]
+- [[Playing Eastern Rome|Playing-Eastern-Rome-en]]
+- [[Fourth Rome|Fourth-Rome-en]]
+- [[Conqueror Expeditions & Decisive Wars|Conqueror-Expeditions-and-Decisive-Wars-en]]
+- [[Historical Religions & New Mechanics|Historical-Religions-and-New-Mechanics-en]]
+- [[Official Submods|Official-Submods-en]]
+- [[FAQ & Troubleshooting|FAQ-and-Troubleshooting-en]]
+- [[Credits & Licenses|Credits-and-Licenses-en]]
 
-**链接**
+**链接 / Links**
 
-- [创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3667460405)
+- [创意工坊 / Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3667460405)
 - [下载 / Releases](https://github.com/miscos330/OEBYZ-Phoenix/releases)
 - [反馈 / Issues](https://github.com/miscos330/OEBYZ-Phoenix/issues)
