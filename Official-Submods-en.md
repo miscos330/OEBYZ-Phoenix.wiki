@@ -1,4 +1,4 @@
-> Applies to **v70.0** (EU5 1.4.9) | [中文](子模组说明) | [English Home](Home-en)
+> Applies to **v83.0** (EU5 1.4.9) | [中文](子模组说明) | [English Home](Home-en)
 
 # Official Submods and Game Rules
 

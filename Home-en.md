@@ -1,4 +1,4 @@
-> Applies to **v70.0** (EU5 1.4.9) | [中文](Home)
+> Applies to **v83.0** (EU5 1.4.9) | [中文](Home)
 
 ![Project Phoenix](images/cover.jpg)
 
@@ -17,6 +17,7 @@ Project Phoenix is an Eastern Roman and pan-Eurasian overhaul for *Europa Univer
 | Play Eastern Rome (1337, 1204, 532) | [Playing Eastern Rome](Playing-Eastern-Rome-en) |
 | Sail west & found the Fourth Rome (1444) | [Fourth Rome](Fourth-Rome-en) |
 | Launch Conqueror Expeditions, 532 Reconquest & Decisive Wars | [Conqueror Expeditions and Decisive Wars](Conqueror-Expeditions-and-Decisive-Wars-en) |
+| Explore v83.0 Nomadic Appanages, Migrations, Openings & Headwear | [v83.0 New Mechanics](v83-New-Mechanics-en) |
 | Explore v70.0 Ethnogenesis, 45 Mission Trees, 532/1204 Overhauls & 379 Event Chains | [v70.0 New Mechanics & Overhauls](v70-New-Mechanics-en) |
 | Learn Historical Religions, Pantheons, Silk Road & v55–v60 Mechanics | [Historical Religions and New Mechanics](Historical-Religions-and-New-Mechanics-en) |
 | Check all 9 official submods, OST & Game Rules | [Official Submods](Official-Submods-en) |
@@ -27,10 +28,11 @@ Additional reference tables (currently in Chinese): [[古典晚期开局]] / [[�
 
 ## Current Version
 
-- **Version:** v70.0
+- **Version:** v83.0
 - **Game:** EU5 1.4.* (1.4.9)
 - **Languages:** English and Simplified Chinese (100% bilingual UI & localization)
 - **Chronicles of All Eras:** 12 starts from 361 to 1821, with Fourth Rome and The Fallen Eagle built in; unsubscribe from the retired standalone *The Fallen Eagle* (`3845632550`) and *1453 Fourth Rome* (`3845210560`) items.
+- **Highlights (v71–v83):** Phoenix Command Dock for every human realm in all 12 bookmarks; cross-era 3D headwear; nomadic sub-appanages & Kurultai; three Eurasian migration chains; opening charters and era governance for all 12 bookmarks; 180+ era-specific country descriptions; 10 AI personalities, two new international organizations, 30 units, 7 native roads, 85 mission trees and 99/99 CI. Known issues: with Glorp UI the Chronicles era descriptions do not show yet; Tang Taizong's futou clips and Qing court attire is not yet historically accurate.
 - **Highlights (v61.0–v70.0):**
   - **Cross-Era 3D Royal Attire & Pause-Safe HUD:** Burnished antique-gold Mongol deel & sable cap, Late Antique purple chlamys, Tang/Song brocade, midnight-navy Napoleonic coat, plus pause-menu hide guards.
   - **12-Era Living World (v62–v65):** 16 cultures, 12 faiths, 15 ethnogenesis movements, 6 religious orders, conqueror devastation & refugees, 4-epoch slavery, 5 continuity engines, 6 bureaucracies, 4 employment systems, 4 diseases, and 3,040+ dynamic toponyms.
