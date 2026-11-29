@@ -1,4 +1,4 @@
-> Applies to **v83.0** (EU5 1.4.9)　|　[中文](安装与加载顺序)
+> Applies to **v100.2** (EU5 1.4.9)　|　[中文](安装与加载顺序)
 
 ## Installing
 
@@ -6,13 +6,13 @@
 
 **Manual install:**
 
-1. Download the archives from [GitHub Releases](https://github.com/miscos330/OEBYZ-Phoenix/releases/tag/v83.0). You can check them against `SHA256SUMS_v83.0.txt` on the same page.
+1. Download the archives from [GitHub Releases](https://github.com/miscos330/OEBYZ-Phoenix/releases/tag/v100.2). You can check them against `SHA256SUMS_v100.2.txt` on the same page.
 2. Extract them into `Documents\Paradox Interactive\Europa Universalis V\mod\`.
 3. Enable them in a playset in the order below.
 
 GitHub has archives for the main mod, Chronicles of All Eras (Fourth Rome and The Fallen Eagle included), the three map styles and the National Destinies compatibility bridge. **National Destinies Deep Integration** and **Glorp UI 1.4.9 Adaptation** are on the Workshop only.
 
-> v83.0 is **not** compatible with saves from earlier versions.
+> v100.2 is **not** compatible with saves from earlier versions.
 >
 > From v48.0, The Fallen Eagle is part of Chronicles of All Eras (Fourth Rome joined in v40.0). If you subscribed to the old "The Fallen Eagle 361–768" (3845632550) or "1453 Fourth Rome" (3845210560), unsubscribe and do not enable them with v70.0.
 
