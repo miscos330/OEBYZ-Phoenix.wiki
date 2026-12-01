@@ -1,4 +1,4 @@
-> Applies to **v120.4** (EU5 1.4.9) | [中文](Home)
+> Applies to **v128.9** (EU5 1.4.9) | [中文](Home)
 
 ![Project Phoenix](images/cover.jpg)
 
@@ -17,6 +17,7 @@ Project Phoenix is an Eastern Roman and pan-Eurasian overhaul for *Europa Univer
 | Play Eastern Rome (1337, 1204, 532) | [Playing Eastern Rome](Playing-Eastern-Rome-en) |
 | Sail west & found the Fourth Rome (1444) | [Fourth Rome](Fourth-Rome-en) |
 | Launch Conqueror Expeditions, 532 Reconquest & Decisive Wars | [Conqueror Expeditions and Decisive Wars](Conqueror-Expeditions-and-Decisive-Wars-en) |
+| Explore v128.9 Kushan Empire, 532 Seven Fronts, 1204 Kurultai & Golden Family | [v128.9 New Mechanics](v128-New-Mechanics-en) |
 | Explore v120.4 Dynamic War, Major AI, Subjects & Native Titles | [v120.4 New Mechanics](v120-New-Mechanics-en) |
 | Explore v100.2 Regalia, Romanization, Appanages, Mongols, Jin & Rum | [v100.2 New Mechanics](v100-New-Mechanics-en) |
 | Explore v83.0 Nomadic Appanages, Migrations, Openings & Headwear | [v83.0 New Mechanics](v83-New-Mechanics-en) |
@@ -30,10 +31,11 @@ Additional reference tables (currently in Chinese): [[古典晚期开局]] / [[�
 
 ## Current Version
 
-- **Version:** v120.4
+- **Version:** v128.9
 - **Game:** EU5 1.4.* (1.4.9)
 - **Languages:** English and Simplified Chinese (100% bilingual UI & localization)
-- **Chronicles of All Eras:** 16 starts (12 historical from 361 to 1821 plus 4 standalone alt-history worlds), with Fourth Rome and The Fallen Eagle built in; unsubscribe from the retired standalone *The Fallen Eagle* (`3845632550`) and *1453 Fourth Rome* (`3845210560`) items.
+- **Chronicles of All Eras:** 18 starts (Late Antiquity 361/395/476/532, the Middle Ages, the modern era and the Alt-History IF worlds), with Fourth Rome and The Fallen Eagle built in; unsubscribe from the retired standalone *The Fallen Eagle* (`3845632550`) and *1453 Fourth Rome* (`3845210560`) items.
+- **Highlights (v120.5–v128.9):** new painted cover and loading screens; 18 starts in one bookmark lobby; a playable 361 Kushan Empire; the 532 seven-front reconquest and Restitutio Orbis; the 1204 Kurultai, Borjigin successions and khanate split; an all-era fort overhaul; the 1245 crash fixed. Note: fixed but not yet re-tested in game: Western Xia no longer annexed before 1225 and Iltutmish taking the Delhi throne after Aibak (fixed in v128.9), Delhi surviving to 1275, the Great Khan and Golden Horde successions after 1241, the Kurultai panel, the Tatar Yoke bridge, the 532 Restitutio Orbis, the Latin Empire charter, the Late-Antique fantasy formables and the 40 dynamic country names.
 - **Highlights (v101–v120.4):** no more instant surrender in dynamic wars and fort holdout; phased major-AI expansion and anti-hegemon coalitions; fiscal overhead, peacetime politics and war logistics; 4 standalone alt-history worlds; the Mongol partition into 18 branch secretariats and overseas uluses; 26 tightened and 7 new historical subject types; native rank titles. Known issues: the 1205 Mongol AI still does not attack Jin within 30 years; the 532 Italian expedition starts late (around 549); the Persian Beglerbeglik subject name may show the wrong text; not yet verified in game: the 1648 Qing–Ming war, Three Feudatories and Han lord titles, 1337 non-European titles, visibility of the 7 new subject types, the 1821 and 1445 bookmarks, fort holdout under a real siege, the Rum restoration and Spartania's early survival.
 - **Highlights (v84–v100.2):** historical regalia rework; 333 portraits with period hair and beards; Imperial Romanization to 34 regions; cross-era appanages and hegemonies; the Mongol Elder Sons' pact, Muqali's viceroyalty, the Jin Nine Dukes and the Rum restoration; strategic goods and financial crises; 58 era units; 60 mission trees; movements and schisms; five thin bookmarks and seven alt-history lines deepened. Known issues: the Rum restoration, Spartania's early survival and the mercenary AI throttle are not yet verified in long live games.
 - **Highlights (v71–v83):** Phoenix Command Dock for every human realm in all 12 bookmarks; cross-era 3D headwear; nomadic sub-appanages & Kurultai; three Eurasian migration chains; opening charters and era governance for all 12 bookmarks; 180+ era-specific country descriptions; 10 AI personalities, two new international organizations, 30 units, 7 native roads, 85 mission trees and 99/99 CI. Known issues: with Glorp UI the Chronicles era descriptions do not show yet; Tang Taizong's futou clips and Qing court attire is not yet historically accurate.
