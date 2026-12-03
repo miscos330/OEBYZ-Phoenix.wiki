@@ -1,4 +1,4 @@
-> Applies to **v128.9** (EU5 1.4.9) | [中文](子模组说明) | [English Home](Home-en)
+> Applies to **v139.2** (EU5 1.4.9) | [中文](子模组说明) | [English Home](Home-en)
 
 # Official Submods and Game Rules
 

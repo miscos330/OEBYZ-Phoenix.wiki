@@ -1,4 +1,4 @@
-**凤凰计划 Wiki**（v128.9）
+**凤凰计划 Wiki**（v139.2）
 
 - [[首页|Home]]
 - [[安装与加载顺序]]
@@ -8,6 +8,7 @@
   - [[近世开局]]
   - [[局势总览]]
   - [[征服者远征与历史决战]]
+  - [[v139.2新机制：瘦身、国库封口、1204大元与1776革命时代]]
   - [[v128.9新机制：贵霜帝国、七大战区与忽里勒台]]
   - [[v120.4新机制：动态战争、主要AI、附庸与本土称谓]]
   - [[v100.2新机制：历史冠服、34区罗马化、跨时代分封与蒙古金朝罗姆]]
@@ -31,6 +32,7 @@
 - [[Playing Eastern Rome|Playing-Eastern-Rome-en]]
 - [[Fourth Rome|Fourth-Rome-en]]
 - [[Conqueror Expeditions & Decisive Wars|Conqueror-Expeditions-and-Decisive-Wars-en]]
+- [[v139.2 New Mechanics|v139-New-Mechanics-en]]
 - [[v128.9 New Mechanics|v128-New-Mechanics-en]]
 - [[v120.4 New Mechanics|v120-New-Mechanics-en]]
 - [[v100.2 New Mechanics|v100-New-Mechanics-en]]
