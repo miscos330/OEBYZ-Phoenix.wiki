@@ -1,4 +1,4 @@
-> Applies to **v139.3** (EU5 1.4.10) | [中文](Home)
+> Applies to **v139.5** (EU5 1.4.10) | [中文](Home)
 
 ![Project Phoenix](images/cover.jpg)
 
@@ -32,10 +32,11 @@ Additional reference tables (currently in Chinese): [[古典晚期开局]] / [[�
 
 ## Current Version
 
-- **Version:** v139.3
+- **Version:** v139.5
 - **Game:** EU5 1.4.* (1.4.10)
 - **Languages:** English and Simplified Chinese (100% bilingual UI & localization)
 - **Chronicles of All Eras:** 18 starts (Late Antiquity 361/395/476/532, the Middle Ages, the modern era and the Alt-History IF worlds), with Fourth Rome and The Fallen Eagle built in; unsubscribe from the retired standalone *The Fallen Eagle* (`3845632550`) and *1453 Fourth Rome* (`3845210560`) items.
+- **v139.5:** stronger French Revolution (AI revolutionary France's armies and war funds, the 1795 Basel and 1797 Campo Formio settlements), the Kingdom of Ireland name and historical Russian and Spanish successions in 1776, and an art upgrade (event paintings, both leaders as 3D portraits on flagship situation panels, 3D headgear and historical figures' looks). Note: the art upgrade ran one 1776 observer game on EU5 1.4.10 to 1799 without mod errors; the French Revolution and 1776 fixes have not been tested in game yet.
 - **v139.3:** updated for EU5 1.4.10; every file that rewrites vanilla was merged again onto 1.4.10 (including the reworked 1337 Red Turban Rebellions). Note: the 1.4.10 adaptation and the v139.2 fixes have not been re-tested in game yet.
 - **Highlights (v129.0–v139.2):** packages slimmed from 680 MB to 495 MB; four-tier AI treasury caps; in 1204 Western Xia's fall, Kublai's Yuan ending the Song and historical khanate successions; in 1776 the French Revolution to Napoleon, the American founding, the partition of Poland and Haitian independence. Note: fixed in v139.2 but not yet re-tested in game: AI France following the historical revolution path in 1776, Qing no longer turning into China at the start and falling into civil war, great powers shielded from early civil wars in 1776–1791, historical successions in Austria, Russia and Prussia, Britain and Spain joining the First Coalition, the treasury cap for rebels and on war settlement, the 1204 Great Yuan becoming a monarchy, and 6 mod runtime errors and the start-date ruler-term warnings cleaned. The 1776 game after 1808 (Peninsular War, Russia, Waterloo) has not been run through in game on this version.
 - **Highlights (v120.5–v128.9):** new painted cover and loading screens; 18 starts in one bookmark lobby; a playable 361 Kushan Empire; the 532 seven-front reconquest and Restitutio Orbis; the 1204 Kurultai, Borjigin successions and khanate split; an all-era fort overhaul; the 1245 crash fixed. Note: fixed but not yet re-tested in game: Western Xia no longer annexed before 1225 and Iltutmish taking the Delhi throne after Aibak (fixed in v128.9), Delhi surviving to 1275, the Great Khan and Golden Horde successions after 1241, the Kurultai panel, the Tatar Yoke bridge, the 532 Restitutio Orbis, the Latin Empire charter, the Late-Antique fantasy formables and the 40 dynamic country names.
