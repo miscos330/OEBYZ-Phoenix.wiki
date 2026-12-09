@@ -37,7 +37,7 @@ You must choose **only one** setup:
 
 ### Misaligned UI, missing buttons, or unit-panel glitches?
 
-1. Place ***Glorp UI 1.4.9 Phoenix Edition*** (`3845632981`) at the **very bottom** of your playset.
+1. Place ***Glorp UI 1.4.10 Phoenix Edition*** (`3845632981`) at the **very bottom** of your playset.
 2. Make sure the original Workshop *Glorp UI* (`3601047146`) is **disabled**.
 3. Make sure you have **at most one** Map Beautification pack (A, B, or C) enabled.
 

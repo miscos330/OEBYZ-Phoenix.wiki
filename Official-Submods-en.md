@@ -1,4 +1,4 @@
-> Applies to **v139.2** (EU5 1.4.9) | [中文](子模组说明) | [English Home](Home-en)
+> Applies to **v139.3** (EU5 1.4.10) | [中文](子模组说明) | [English Home](Home-en)
 
 # Official Submods and Game Rules
 
@@ -20,7 +20,7 @@ Place every enabled submod **below** the Project Phoenix main mod in the exact o
 | **Map Beautification B — High-Contrast Political** | [3845632683](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632683) | Yes | Optional; **pick one** of A / B / C |
 | **Map Beautification C — Imperial Parchment** | [3845632746](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632746) | Yes | Optional; **pick one** of A / B / C |
 | **Project Phoenix Soundtrack OST** | [3846593343](https://steamcommunity.com/sharedfiles/filedetails/?id=3846593343) | Workshop only | 60 symphonic tracks; runs standalone; **multiplayer checksum-safe** |
-| **Glorp UI 1.4.9 Phoenix Edition** | [3845632981](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632981) | Workshop only | Optional; **always load last**; do not combine with original Glorp UI |
+| **Glorp UI 1.4.10 Phoenix Edition** | [3845632981](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632981) | Workshop only | Optional; **always load last**; do not combine with original Glorp UI |
 
 ### Retired Items (Unsubscribe — Do Not Enable)
 
@@ -74,9 +74,9 @@ Enable **at most one** map style at a time.
 - **Compatibility:** Do not combine with other mods that alter vanilla dynamic music playlists (such as *EU4 Soundtrack for EU5*).
 - **Licensing:** Tracks 01–42 are used with formal permission from *The Fallen Eagle* (`2243307127`); Tracks 43–54 come from the *0 A.D.* Official Soundtrack (Omri Lahav / Wildfire Games, **CC BY-SA 3.0**); Tracks 55–60 come from Kevin MacLeod (**CC BY 4.0**), Scott Buckley (**CC BY 4.0**), and Emilio Villalba & Sara Marina (**CC BY 3.0**). See [Credits and Licenses](Credits-and-Licenses-en) and `third_party/OST_LICENSES.md` inside the OST submod.
 
-### Glorp UI 1.4.9 Phoenix Edition (`3845632981`)
+### Glorp UI 1.4.10 Phoenix Edition (`3845632981`)
 
-Licensed adaptation of *Glorp UI* (`3601047146`) built specifically for EU5 1.4.9 and Project Phoenix:
+Licensed adaptation of *Glorp UI* (`3601047146`) built specifically for EU5 1.4.10 and Project Phoenix:
 
 - Streamlined top bar and quick-navigation dock integration;
 - Widened Celestial Secretariat decision headers;
@@ -96,7 +96,7 @@ Licensed adaptation of *Glorp UI* (`3601047146`) built specifically for EU5 1.4.
 | 3 | National Destinies Deep Integration (`3845632867`) **or** Bridge (`3845632818`) | Optional; pick one |
 | 4 | Map Beautification A / B / C (`3845632643` / `3845632683` / `3845632746`) | Optional; pick one |
 | 5 | Project Phoenix Soundtrack OST (`3846593343`) | Optional; checksum-safe |
-| 6 | Glorp UI 1.4.9 Phoenix Edition (`3845632981`) | Optional; **always last** |
+| 6 | Glorp UI 1.4.10 Phoenix Edition (`3845632981`) | Optional; **always last** |
 
 ---
 

@@ -18,7 +18,7 @@ The following works are integrated into the Project Phoenix series with formal p
 | **The Fallen Eagle** (CK3) | [2243307127](https://steamcommunity.com/sharedfiles/filedetails/?id=2243307127) | Late Antiquity (361–768) clean-room 2D artwork, heraldry, character designs, and 42 symphonic OST tracks | Formal permission from *The Fallen Eagle* Mod Team |
 | **Bamboo King's Community Flavor Pack** | [3763953914](https://steamcommunity.com/sharedfiles/filedetails/?id=3763953914) | Selected Byzantine & Yuan 3D unit/portrait meshes and textures (`oe_yp_`, `oe_bu_`, `oe_yu_`) | Formal permission from Bamboo King (rights retained by Bamboo King) |
 | **National Destinies** & Chinese Localization | [3668193813](https://steamcommunity.com/sharedfiles/filedetails/?id=3668193813) / [3744757513](https://steamcommunity.com/sharedfiles/filedetails/?id=3744757513) | *National Destinies Deep Integration* submod | Formal permission |
-| **Glorp UI** | [3601047146](https://steamcommunity.com/sharedfiles/filedetails/?id=3601047146) | *Glorp UI 1.4.9 Phoenix Edition* submod | Formal permission |
+| **Glorp UI** | [3601047146](https://steamcommunity.com/sharedfiles/filedetails/?id=3601047146) | *Glorp UI 1.4.10 Phoenix Edition* submod | Formal permission |
 
 Full permission records, manifests, and SHA-256 provenance ledgers are kept in the repository's [`third_party/`](https://github.com/miscos330/OEBYZ-Phoenix/tree/main/third_party) directory.
 
