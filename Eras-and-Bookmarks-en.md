@@ -2,10 +2,12 @@
 
 # Eras and Bookmarks (361–1821)
 
-The Project Phoenix series spans **12 playable start dates**:
+The Project Phoenix series spans **18 playable start dates**:
 
-- **Medieval to Early Modern (6 starts):** 1204, 1337, 1444, 1648, 1776, and 1821 (Main Mod + *Chronicles of All Eras*).
 - **Late Antiquity (6 starts):** 361, 395, 476, 532, 632, and 768 (formerly *The Fallen Eagle*; merged into *Chronicles of All Eras* since v48.0).
+- **High Middle Ages (2 starts):** 867 (*Wrath of the Northmen & Late Tang*) and 1066 (*Hastings, Manzikert & Northern Song*).
+- **Medieval to Early Modern (6 starts):** 1204, 1337, 1444, 1644, 1776, and 1821 (Main Mod + *Chronicles of All Eras*).
+- **Alternate History IF (4 scenarios):** 1460 Fourth Rome, 769 Twin Romes, 1205 Eternal Latin, and 1445 Treasure Fleet Ming & Sunset Invasion; see [架空剧本](架空剧本) (Chinese).
 
 On the start screen, pick your era from the bookmark bar and then select any playable nation on the lobby map. EU5 1.4.9 bookmarks choose the start year rather than locking a specific country.
 
@@ -17,14 +19,14 @@ For detailed regional rosters and starting rulers (currently in Chinese), see [[
 
 ## Medieval to Early Modern (1204–1821)
 
-*Chronicles of All Eras* adds five full historical bookmarks (1204, 1444, 1648, 1776, 1821) alongside the overhauled 1337 vanilla start. It also adds a CK3-style theater browser (32 regional theaters with era-painted oil illustrations), custom dynastic ruler portraits, 3D historical figures, 355 era-calibrated country profiles, and 492 pre-1337 advances.
+*Chronicles of All Eras* adds five full historical bookmarks (1204, 1444, 1644, 1776, 1821) alongside the overhauled 1337 vanilla start. It also adds a CK3-style theater browser (32 regional theaters with era-painted oil illustrations), custom dynastic ruler portraits, 3D historical figures, 355 era-calibrated country profiles, and 492 pre-1337 advances.
 
 | Era | Bookmark | Start Date | Highlights |
 |---|---|---|---|
 | **1204** | Fourth Crusade & Nicaean Exile | 1204-05-16 | Constantinople has fallen to the Latin Empire. Byzantium opens as the **Empire of Nicaea** with 20 lost cores across Constantinople and Thrace and restores the imperial title upon retaking the Queen of Cities. In the East, Temüjin unites the steppe before launching the **Great Mongol Five-Khan Enfeoffment**. Uses the mod's *High Middle Ages* age. |
 | **1337** | Vanilla Start (Main Mod Overhaul) | 1337 | Eastern Rome's existential crisis amid civil war, Ottoman rise, and Balkan rivals, paired with deep content across Eurasia—including first- and second-wave polish for Scotland, Ireland, Scandinavia, Bohemia, Hungary, Italian city-states, Poland-Lithuania, Golden Horde successors, Delhi, Vijayanagara, Solomonic Ethiopia, Mali/Songhai, Dai Viet, Majapahit, Ayutthaya, Goryeo/Joseon, Nanbokucho Japan, Aztecs, and Incas. See [Playing Eastern Rome](Playing-Eastern-Rome-en). |
 | **1444** | Day After Varna & Dual-Path Rome | 1444-11-11 | The morning after the Battle of Varna. John VIII chooses between defending Constantinople in the Old World (with royal reforms balanced within legal slot limits) or sailing west to found the **Fourth Rome** in Chesapeake Bay (see [Fourth Rome](Fourth-Rome-en)). Also features Hunyadi, pre-Tumu Ming, Shah Rukh's Timurids, Ulugh Beg's Samarkand, and Pachacuti's Inca Empire. |
-| **1648** | Peace of Westphalia & Ming–Qing Transition | 1648-10-24 | Europe's post-Thirty Years' War balance, Louis XIV's France, Anglo-Dutch maritime rivalry, Spanish Viceroyalties, Polish-Lithuanian Golden Liberty, and East Asia's Southern Ming resurgence, Qing Three Feudatories, and Koxinga's Luzon–Nanyang campaigns. |
+| **1644** | The Jiashen Crisis & Thirty Years' War | 1644-04-18 | Dashun's armies reach Beijing, Daxi holds Sichuan and the Qing banners wait beyond Shanhai Pass while Wu Sangui and the Southern Ming garrisons choose sides; in Europe the Thirty Years' War and the English Civil War are at their height. |
 | **1776** | Age of Revolutions & Twilight of Empires | 1776-07-04 | American Revolutionary War (Continental Congress IO), Qianlong's Ten Great Campaigns and Qing Lifanyuan, Maratha Confederacy IO vs. the East India Company, Catherine the Great's *Greek Plan*, and Atlantic constitutional upheaval. |
 | **1821** | Greek Independence & Concert of Europe | 1821-03-25 | Greek War of Independence and the *Megali Idea*, the German Confederation and Concert of Europe IOs, Bolívar's Latin American liberation, Muhammad Ali's modernizing Egypt, Daoguang-era Qing reform, 174 standing armies, and the opt-in **Bonapartist Empire of the Gulf** alternate-history scenario. |
 
@@ -36,7 +38,7 @@ Every situation includes its own dedicated UI panel (129/129 custom situation pa
 
 - **1204:** *Fourth Crusade & Partition of Romania*; *Shattered Purple* seven-way imperial struggle; *Steppe Unification & Great Ulus*; *Kaixi Northern Expedition* (Song–Jin–Mongol storm).
 - **1444:** *Post-Varna Renaissance Order*; *Fourth Odyssey* & Fourth Rome saga; plus player-accessible alternate-history arcs (*Zheng He Returns*, *Varna Counterattack*, *Twin Eagles: Moscow & Constantinople*, *Al-Andalus Revival*, *Mamluk Suez Canal*, *Samarkand Golden Age*) where AI defaults to historical choices.
-- **1648:** *Southern Ming Resurgence & Kangxi's Three Feudatories*; *Westphalian Hegemony*; *Anglo-Dutch Maritime Rivalry*; *Louis XIV the Sun King*.
+- **1644:** opens with *The Jiashen Crisis: Mandate of Heaven* (Ming, Qing, Dashun, Daxi and the Guanning Army fight for Beijing, Nanjing, Xi'an and Chengdu); once it ends (by 1650 at the latest) *Southern Ming Resurgence* and the Three Feudatories follow, alongside *Anglo-Dutch Maritime Rivalry*, with *Louis XIV the Sun King* from 1660.
 - **1776:** *American Revolution & Atlantic Imperial Federation*; *Qianlong's Crossroads*; *Struggle for India (Maratha vs. EIC)*; *Catherine's Greek Plan*.
 - **1821:** *Concert of Europe vs. Spring of Nations*; *Greek Uprising & Megali Idea*; *Muhammad Ali & Daoguang Self-Strengthening*; and the opt-in *Eagle Across the Atlantic* (Napoleon).
 

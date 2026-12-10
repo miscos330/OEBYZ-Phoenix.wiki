@@ -43,7 +43,7 @@ Every non-1337 bookmark features era-tailored expeditions and counter-actions (a
 | **768** | Dispatch Charlemagne's Lombard Expedition; Abbasid–Byzantine frontier raids and prisoner exchanges |
 | **1204** | Dispatch Nicaean Vanguard for New Rome & incite Greek city uprisings; Mongol Iron Cavalry Vanguard & *Ally Jin vs. Ally Mongols* |
 | **1444 / 1453** | Call *Genoese–Papal Volunteers for Constantinople*; Ottoman *Cast Urban's Great Bombard* |
-| **1648** | Launch Koxinga's Northern Expedition & Taiwan Liberation; Qing *Eight-Banner Coastal Evacuation & Mobilization* |
+| **1644** | Launch Koxinga's Northern Expedition & Taiwan Liberation; Qing *Eight-Banner Coastal Evacuation & Mobilization* |
 | **1776** | Launch Catherine's *Greek Plan* Expedition; Lafayette's Continental Army Expedition; Ottoman *Nizam-i Cedid & Danube Fortresses* |
 | **1821** | *Eagle of St. Helena*: Napoleon's Return (optional tag-switch to Napoleon); Thracian Liberation Vanguard; Battle of Navarino Great-Power Fleet Intervention |
 
@@ -87,7 +87,7 @@ Beyond the universal *Reclaim Imperial Territory* CB in non-1337 eras, **16 dedi
 | **1204** | Reconquest of the Queen of Cities | Restoration of Constantinople Treaty |
 | **1204** | Great Khan's Southern War Against Jin | Submission of Yanyun & Hebei Treaty |
 | **1444 / 1453** | Reconquest of Rumelia | Restoration of Roman Rumelia |
-| **1648** | Decisive War for Jiangnan | Settlement of Jiangnan Treaty |
+| **1644** | Decisive War for Jiangnan | Settlement of Jiangnan Treaty |
 | **1776** | Catherine's *Greek Plan* | Black Sea & Rumelia Partition Treaty |
 | **1821** | *Megali Idea*: Two Continents & Five Seas | Greater Greece Restoration Treaty |
 
