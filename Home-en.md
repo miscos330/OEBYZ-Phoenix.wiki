@@ -1,4 +1,4 @@
-> Applies to **v139.5** (EU5 1.4.10) | [中文](Home)
+> Applies to **v139.8** (EU5 1.4.10) | [中文](Home)
 
 ![Project Phoenix](images/cover.jpg)
 
@@ -32,10 +32,11 @@ Additional reference tables (currently in Chinese): [[古典晚期开局]] / [[�
 
 ## Current Version
 
-- **Version:** v139.5
+- **Version:** v139.8
 - **Game:** EU5 1.4.* (1.4.10)
 - **Languages:** English and Simplified Chinese (100% bilingual UI & localization)
 - **Chronicles of All Eras:** 18 starts (Late Antiquity 361/395/476/532, the Middle Ages, the modern era and the Alt-History IF worlds), with Fourth Rome and The Fallen Eagle built in; unsubscribe from the retired standalone *The Fallen Eagle* (`3845632550`) and *1453 Fourth Rome* (`3845210560`) items.
+- **v139.8:** includes v139.6 and v139.7, which were not published on their own: Viet Nam named Empire of Viet Nam at the 1821 start and a 1644 description for Ming; Qocho Uyghurs in 1066, doubled surnames and rank words fixed, 867 and 1066 country descriptions of their own; four treaty checkpoints protecting AI Napoleonic France's natural frontiers; 110+ name fixes across all 18 starts and 131 revisions to 9 flagship event sets; 76 new unit illustrations and 278 new event pictures. Note: v139.7 was re-tested in game on 2026-12-18 on EU5 1.4.10 (the 1776–1815 main line and the 867, 1066, 1644 and 1821 starts): in a 1776 observer game run to 1815 France no longer collapsed and all four treaty checkpoints fired, but Cologne, Mainz and other Rhine left-bank lands stayed independent minors; peace while losing was not observed. Not yet re-tested in game: the two v139.8 fixes (the 1821 Viet Nam name and the 1644 Ming description), the 867 and 1066 renaming decision tooltips, Tuoba Shi's English name (361), the 1644 Jiashen situation text, the 532, 632 and other starts, the new art in game, and the map styles, the bridge and the Soundtrack with this version.
 - **v139.5:** stronger French Revolution (AI revolutionary France's armies and war funds, the 1795 Basel and 1797 Campo Formio settlements), the Kingdom of Ireland name and historical Russian and Spanish successions in 1776, and an art upgrade (event paintings, both leaders as 3D portraits on flagship situation panels, 3D headgear and historical figures' looks). Note: the art upgrade ran one 1776 observer game on EU5 1.4.10 to 1799 without mod errors; the French Revolution and 1776 fixes have not been tested in game yet.
 - **v139.3:** updated for EU5 1.4.10; every file that rewrites vanilla was merged again onto 1.4.10 (including the reworked 1337 Red Turban Rebellions). Note: the 1.4.10 adaptation and the v139.2 fixes have not been re-tested in game yet.
 - **Highlights (v129.0–v139.2):** packages slimmed from 680 MB to 495 MB; four-tier AI treasury caps; in 1204 Western Xia's fall, Kublai's Yuan ending the Song and historical khanate successions; in 1776 the French Revolution to Napoleon, the American founding, the partition of Poland and Haitian independence. Note: fixed in v139.2 but not yet re-tested in game: AI France following the historical revolution path in 1776, Qing no longer turning into China at the start and falling into civil war, great powers shielded from early civil wars in 1776–1791, historical successions in Austria, Russia and Prussia, Britain and Spain joining the First Coalition, the treasury cap for rebels and on war settlement, the 1204 Great Yuan becoming a monarchy, and 6 mod runtime errors and the start-date ruler-term warnings cleaned. The 1776 game after 1808 (Peninsular War, Russia, Waterloo) has not been run through in game on this version.

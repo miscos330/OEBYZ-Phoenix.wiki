@@ -1,4 +1,4 @@
-> Applies to **v139.5** (EU5 1.4.10) | [中文](子模组说明) | [English Home](Home-en)
+> Applies to **v139.8** (EU5 1.4.10) | [中文](子模组说明) | [English Home](Home-en)
 
 # Official Submods and Game Rules
 
@@ -13,7 +13,7 @@ Place every enabled submod **below** the Project Phoenix main mod in the exact o
 | Item | Steam Workshop ID | GitHub Manual Zip | Dependencies / Notes |
 |---|---|---|---|
 | **Project Phoenix Main Mod** | [3667460405](https://steamcommunity.com/sharedfiles/filedetails/?id=3667460405) | Yes | Built-in *Descriptions Expanded* (do not subscribe separately) |
-| **Chronicles of All Eras** *(incl. Fourth Rome & The Fallen Eagle)* | [3844848618](https://steamcommunity.com/sharedfiles/filedetails/?id=3844848618) | Yes | Runs standalone with vanilla EU5 or below Main Mod |
+| **Chronicles of All Eras** *(incl. Fourth Rome & The Fallen Eagle)* | [3844848618](https://steamcommunity.com/sharedfiles/filedetails/?id=3844848618) | Yes | Requires Main Mod; load below it |
 | **National Destinies Deep Integration** | [3845632867](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632867) | Workshop only | Requires Main Mod; do **not** combine with standalone ND or Bridge |
 | **National Destinies Compatibility Bridge** | [3845632818](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632818) | Yes | Requires Main Mod + Workshop *National Destinies* (`3668193813`) |
 | **Map Beautification A — Classic Cartography** | [3845632643](https://steamcommunity.com/sharedfiles/filedetails/?id=3845632643) | Yes | Optional; **pick one** of A / B / C |
@@ -35,7 +35,7 @@ Place every enabled submod **below** the Project Phoenix main mod in the exact o
 
 ### Chronicles of All Eras (`3844848618`)
 
-Unified 12-bookmark package spanning **361–1821** (Late Antiquity: 361, 395, 476, 532, 632, 768; Medieval to Early Modern: 1204, 1337, 1444, 1648, 1776, 1821). Switch between both tabs at the top of the bookmark screen. Runs standalone with vanilla EU5 or below the Main Mod.
+Unified 12-bookmark package spanning **361–1821** (Late Antiquity: 361, 395, 476, 532, 632, 768; Medieval to Early Modern: 1204, 1337, 1444, 1648, 1776, 1821). Switch between both tabs at the top of the bookmark screen. Requires the Main Mod; load it below the Main Mod.
 
 - CK3-style theater selection across 32 oil-painted regional bookmarks, custom dynastic ruler portraits, and 3D historical figures.
 - 355 era-calibrated country profiles, 492 pre-1337 advances, 9 historical religions (with v57.0 pantheons, holy sites, and Ecumenical Councils), 10 flagship chapter mission trees (v58.0), and 100% custom situation UI panels.
@@ -92,7 +92,7 @@ Licensed adaptation of *Glorp UI* (`3601047146`) built specifically for EU5 1.4.
 |---:|---|---|
 | — | *Descriptions for Every Tile* / *Every Historical Character* (optional) | Place **above** Main Mod |
 | 1 | Project Phoenix Main Mod (`3667460405`) | Includes *Descriptions Expanded* |
-| 2 | Chronicles of All Eras (`3844848618`) | Optional; runs standalone |
+| 2 | Chronicles of All Eras (`3844848618`) | Optional; requires Main Mod |
 | 3 | National Destinies Deep Integration (`3845632867`) **or** Bridge (`3845632818`) | Optional; pick one |
 | 4 | Map Beautification A / B / C (`3845632643` / `3845632683` / `3845632746`) | Optional; pick one |
 | 5 | Project Phoenix Soundtrack OST (`3846593343`) | Optional; checksum-safe |
