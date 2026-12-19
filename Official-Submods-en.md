@@ -1,4 +1,4 @@
-> Applies to **v139.8** (EU5 1.4.10) | [中文](子模组说明) | [English Home](Home-en)
+> Applies to **v140.1** (EU5 1.4.10) | [中文](子模组说明) | [English Home](Home-en)
 
 # Official Submods and Game Rules
 
@@ -35,7 +35,7 @@ Place every enabled submod **below** the Project Phoenix main mod in the exact o
 
 ### Chronicles of All Eras (`3844848618`)
 
-Unified 12-bookmark package spanning **361–1821** (Late Antiquity: 361, 395, 476, 532, 632, 768; Medieval to Early Modern: 1204, 1337, 1444, 1648, 1776, 1821). Switch between both tabs at the top of the bookmark screen. Requires the Main Mod; load it below the Main Mod.
+Unified package with 18 starts spanning **361–1821** (Late Antiquity: 361, 395, 476, 532, 632, 768; Early and High Middle Ages: 867, 1066; Medieval to Early Modern: 1204, 1337, 1444, 1644, 1776, 1821; plus the What-If 768, 1204, 1444 and 1460 starts). Switch between both tabs at the top of the bookmark screen. Requires the Main Mod; load it below the Main Mod.
 
 - CK3-style theater selection across 32 oil-painted regional bookmarks, custom dynastic ruler portraits, and 3D historical figures.
 - 355 era-calibrated country profiles, 492 pre-1337 advances, 9 historical religions (with v57.0 pantheons, holy sites, and Ecumenical Councils), 10 flagship chapter mission trees (v58.0), and 100% custom situation UI panels.
