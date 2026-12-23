@@ -1,119 +1,115 @@
-> Applies to **v70.0** (EU5 1.4.9) | [中文](征服者远征与历史决战) | [English Home](Home-en)
+> Applies to **v140.1** (EU5 1.4.10) | [中文](征服者远征与历史决战) | [English Home](Home-en)
 
 # Conqueror Expeditions and Decisive Wars
 
-Project Phoenix pairs **Conqueror Expeditions**, **Dynamic Province-Capital Seizure**, **16 one-on-one Decisive Historical Wars**, and the **Great Mongol Five-Khan Enfeoffment** so grand historical campaigns feel swift, dramatic, and faithful to real map changes—without dragging through decades of piecemeal peace deals.
+Expeditions land a historical commander and his army on an enemy coast. Decisive wars are one-on-one wars with their own casus belli and peace treaty. Both need ***Chronicles of All Eras*** (`3844848618`) together with the main mod. The dynamic province rules in section 3 also work in the 1337 start with the main mod alone.
 
-Non-1337 bookmarks require ***Chronicles of All Eras*** (`3844848618`); the Dynamic Province-Capital War engine also works directly in the 1337 Main Mod.
-
----
-
-## 1. 532 Justinian Grand Redesign & How Expeditions Work
-
-Completely rebuilt in v55.0, the 532 *Renovatio Imperii* showcases the expedition system at its best:
-
-1. **Launch:** Open the *Justinian's Reconquest* situation panel and select *Dispatch Belisarius's North African Expedition* (or the Italian / Spanish equivalents).
-2. **Choose Target & Beachhead:** Pick the target kingdom and a coastal landing location.
-3. **Autonomous Duchy-Rank Expedition:** Spawns an independent Duchy-rank Exarch expeditionary vassal carrying its historical Roman commander (**Belisarius**, **Narses**, or **Liberius**), fleet, war chest, and your current Chalcedonian faith—and immediately declares war **as attacker** using a bespoke Reconquest CB:
-   - `Vandalic Reconquest Expedition` (`cb_oe_v55_532_vandalic_reconquest`)
-   - `Gothic War Reconquest Expedition` (`cb_oe_v55_532_gothic_reconquest`)
-   - `Spania Reconquest Expedition` (`cb_oe_v55_532_spania_reconquest`)
-4. **Warscore + Key-City Auto-Capitulation:**
-   - **North Africa (Vandals):** Capture **Carthage** with warscore `≥ 55%` → triggers *Surrender at Mount Papua*, transferring North Africa, Sardinia, **all 8 Corsica locations**, and the Balearic Islands while eliminating the Vandal Kingdom.
-   - **Italy (Ostrogothic Kingdom, `FXO`):** Capture **Rome & Ravenna** with warscore `≥ 60%` → full Ostrogothic theater capitulation (`FXO` is also prevented from prematurely forming modern Italy).
-   - **Spain (Visigoths):** Capture **Córdoba, Seville & Cartagena** with warscore `≥ 45%` → transfers Southern Spania directly to imperial administration.
-   - **10-Year Postwar Truce:** Whenever a defeated enemy retains holdings outside the contested theater, a 10-year truce applies automatically after settlement.
-5. **Follow-Up Command & Causal Gating:** Use situation actions or the *Reinforce Exarch Front* decision to ship reinforcements, join the front directly, recall an expedition, charter Western Exarchates, or centralize them into direct provinces. All 532 narrative milestones—**540 Ravenna Gothic Crown** (with optional tag-switch to Belisarius), **Totila's Resurgence**, Western coalition appeals to **Khosrow I**, and peaceful integration of Isauria/Osroene—are strictly gated on real map ownership and war progress so postwar events never fire prematurely.
-
-Wars declared via expeditions target only the chosen realm and its subjects (plus overlord if targeting a subject), avoiding unwanted region-wide dogpiles.
+The 867, 1066 and What-If starts have no expeditions of their own.
 
 ---
 
-## 2. Expeditions Across All 12 Eras (361–1821)
+## 1. How an Expedition Works (532 as the example)
 
-Every non-1337 bookmark features era-tailored expeditions and counter-actions (all supporting reinforcement and recall):
+1. **Launch:** open the *Justinian's Reconquest* situation and choose **Launch Belisarius's North African Expedition**, **Launch Imperial Gothic War Expedition to Italy** or **Launch Liberius's Spania Expedition**.
+2. **Choose a target and a beachhead:** pick the target country, then a coastal location.
+3. **The army sails:** an expedition subject appears with its historical commander and fleet and fights on its own.
+4. **Occupation is conquest:** what the expedition occupies inside the theater becomes its land. It is lost again if the enemy retakes it.
+5. **Follow-up:** *Reinforce Active Expedition*, *Recall Expedition & Enforce Peace*, *Charter & Subsidize Western Exarchate* or *Directly Integrate Western Exarchate*.
 
-| Era | Expeditions & Counter-Measures |
+The war involves only the target and its subjects (and its overlord, if it has one).
+
+**Early surrender of an AI opponent in 532:**
+
+| Theater | Any one of these |
 |---|---|
-| **361** | Dispatch Julian's Mesopotamian Expedition; Sasanian counter-action *Shapur's Dikes & Scorched Earth* |
-| **395** | Commission *Stilicho's Western Protectorate Army*; *Illyricum Foederati Accord* |
-| **476** | Proclaim *Theodoric's Imperial Edict for Italy* |
-| **532** | Belisarius's North African Expedition, Belisarius/Narses Italian Expedition, Liberius's Spanish Expedition |
-| **632** | Dispatch Khalid's Syria–Mesopotamia Vanguard; Tang Anxi Western Expedition; Eastern Roman *Taurus Mountain Defense & Theme Mobilization* |
-| **768** | Dispatch Charlemagne's Lombard Expedition; Abbasid–Byzantine frontier raids and prisoner exchanges |
-| **1204** | Dispatch Nicaean Vanguard for New Rome & incite Greek city uprisings; Mongol Iron Cavalry Vanguard & *Ally Jin vs. Ally Mongols* |
-| **1444 / 1453** | Call *Genoese–Papal Volunteers for Constantinople*; Ottoman *Cast Urban's Great Bombard* |
-| **1644** | Launch Koxinga's Northern Expedition & Taiwan Liberation; Qing *Eight-Banner Coastal Evacuation & Mobilization* |
-| **1776** | Launch Catherine's *Greek Plan* Expedition; Lafayette's Continental Army Expedition; Ottoman *Nizam-i Cedid & Danube Fortresses* |
-| **1821** | *Eagle of St. Helena*: Napoleon's Return (optional tag-switch to Napoleon); Thracian Liberation Vanguard; Battle of Navarino Great-Power Fleet Intervention |
+| **North Africa (Vandals)** | After 6 months of war: capital taken and war score `≥ 45` (`≥ 25` if the Vandals hold 15 locations or fewer), or war score `≥ 75` |
+| **Italy (Ostrogoths)** | After 8 months of war: war score `≥ 45`, or Rome and Ravenna taken and war score `≥ 35`, or the Ostrogoths hold 75 locations or fewer and war score `≥ 30` |
+| **Spain (Visigoths)** | War score `≥ 35`, or the Visigoths hold 30 locations or fewer and war score `≥ 20`, or Cartagena held after 18 months |
+
+A defeated enemy that still holds land elsewhere gets a 10-year truce. Countries led by players are never forced to surrender this way.
+
+**Also in 532:** the Gothic crown offered at Ravenna in 540 (you may switch to Belisarius), Totila's return, the western kingdoms' war band and their embassy to Khosrow I, the decision *Imperial Renovatio Front Command*, and the peaceful integration of inner Anatolian and Euphrates marches.
 
 ---
 
-## 3. Dynamic Province-Capital Seizure & Auto-Victory Engine (v55.0)
+## 2. Expeditions by Start
 
-Capturing an enemy provincial capital during major conquest and pacification wars now reshapes borders in real time—governed by a lobby Game Rule with strict protection for human defenders.
+| Start | Expeditions and counter-measures |
+|---|---|
+| **361** | Dispatch Julian's Euphrates Expedition; Sasanian side: Shapur's Euphrates Dykes & Scorched Earth |
+| **395** | Decisions *Commission Stilicho's Western Relief Vanguard* and *Broker the Illyricum Foederati Treaty* |
+| **476** | Zeno's Ostrogothic Mandate for Italy |
+| **532** | The three expeditions above; western side: Rally Western Warhost, Petition Khosrow I |
+| **632** | Unleash Khalid's Desert Vanguard; Dispatch Li Jing's Anxi Protectorate Expedition; Eastern Roman side: Heraclius's Taurus Mountain Defense |
+| **768** | Charlemagne's Lombard Crown Expedition; Thughur Frontier Raid & Exchange |
+| **1204** | Launch New Rome Reconquest Vanguard; Incite Greek Urban Uprising |
+| **1444** | Decision *Summon Giustiniani & the Papal Relief Squadron*; Ottoman side: Cast Urban's Basilica Bombard |
+| **1644** | Launch Koxinga's Northern Expedition; Launch the Taiwan Liberation Armada; Qing side: Eight Banners Coastal Clearance & Mobilization |
+| **1776** | Launch Catherine's Greek Plan Expedition; Dispatch Lafayette's Continental Corps; Ottoman side: Nizam-i Cedid & Danube Fortress Mobilization |
+| **1821** | The Eagle Returns: Landing in Provence (optional; you may switch to Napoleon); Launch the Thracian Liberation Vanguard; Battle of Navarino Naval Intervention |
 
-- **Lobby Game Rule:** **Dynamic Wars: Provincial Capital Instant Seizure** (default: **Provincial Capital Flip**). Switch freely before game start to **Classic Single-Location Flip** or **Disabled (Standard Peace Treaties)**.
-- **Where It Applies:**
-  - All 12 *Chronicles of All Eras* bookmarks' expeditions, historical upheaval wars, Mongol blitzkrieg, and decisive CBs.
-  - **1337 Main Mod:** 14 Pacification & Reconquest CBs, 9 Byzantine Reconquest theaters, 5 vanilla conflict situations, and any realm with an active **Proclaim Imperial Pacification Campaign** edict (3-year doctrine, 5-year cooldown).
-- **How It Works:**
-  - **Whole-Province Flip Against AI:** Occupying or winning a siege on an AI enemy's provincial capital (`is_province_capital = yes`) immediately transfers **every enemy-owned location in that province** directly into the conqueror's realm (allies, neutral nations, and civil wars are strictly shielded from accidental annexation).
-  - **Human-Defender Protection:** If an AI attacker captures a **human player's** provincial capital, **ONLY that single capital tile flips** and a warning event fires—AI can **never** instantly annex a player's whole province.
-  - **Warscore + Enemy Capital Auto-Capitulation:** Against an AI enemy, holding their national capital at `≥ 65%` warscore (or reaching `≥ 80%` warscore) triggers a **3-choice surrender event**:
-    1. *Accept Decisive Theater Capitulation* — annex their capital region plus occupied enemy locations and sign immediate peace;
-    2. *Force Vassalization & War Indemnity* — compel immediate vassalage (or extract gold and prestige if ineligible);
-    3. *Reject & Continue Manual War* — keep fighting for custom peace terms.
-    Human defenders are **never** forced into auto-capitulation.
+The buttons are in the matching situation window and appear only while that situation is active. By default, the Greek Plan (1776) and the Megali Idea (1821) open only when a player leads a country involved.
 
 ---
 
-## 4. Sixteen One-on-One Decisive Wars & Historical Peace Treaties
+## 3. Dynamic Province Capture
 
-Beyond the universal *Reclaim Imperial Territory* CB in non-1337 eras, **16 dedicated historical decisive wars** pair a custom CB with a one-click historical peace treaty:
+Taking an enemy provincial capital in certain wars can change borders at once. A game rule controls it: **1337 Dynamic Wars: Provincial Capital Seizure** in the 1337 start, **Dynamic Wars: Provincial Capital Instant Seizure** in the others. Options: *Provincial Capital Flip (Default)*, *Classic Single-Location Flip* and *Disabled (Standard Peace Treaties)*.
 
-| Era | Casus Belli | Exclusive Peace Treaty |
+- **Whole province:** when you take an AI country's provincial capital, the rest of that enemy's land in the province follows if no untaken enemy fort remains there **and** either the capital had a fort or you already hold at least half of the province.
+- **Protection for players:** if an AI takes a human player's provincial capital, only that one location changes hands. **Exception:** between 1204 and 1368 the Great Mongol Empire takes the whole province. The rule *Great Mongol Empire: Dynamic Blitzkrieg Seizure* turns this off.
+- **Early surrender:** after at least 6 months of war, an AI enemy that is clearly beaten can offer to surrender. You need a high war score and usually its capital and about a third of its land. You can then:
+  1. accept the surrender, take the theater and end the war;
+  2. force vassalization and an indemnity;
+  3. refuse and keep fighting.
+
+  Human players are never forced to surrender.
+
+---
+
+## 4. Sixteen Decisive Wars and Their Treaties
+
+Starts other than 1337 share the casus belli *Imperial Reconquest of Lost Provinces* for eligible claimants to the Empire. In addition there are 16 one-on-one wars:
+
+| Start | Casus belli | Peace treaty |
 |---|---|---|
-| **532** | Reconquest of Africa & Carthage | Restoration of Roman Africa |
+| **532** | Vandalic Reconquest of Africa | Restoration of Roman Africa |
 | **532** | Gothic War for Italy | Pragmatic Sanction of Italy |
-| **532** | Expedition for Roman Spania | Charter of the Province of Spania |
-| **532** | Roman–Persian Eastern Frontier War | Permanent Eastern Frontier Settlement |
-| **361** | Julian's Ctesiphon Campaign | Treaty of the Tigris & Armenia |
-| **395** | Reunification of East & West | Sole Augustus Coronation Treaty |
-| **476** | Imperial Edict for Italy | Enforcement of the Italian Patriciate |
-| **632** | Rashidun Great Conquest (*Futuh*) | Treaty of Great Submission |
-| **632** | Heavenly Khaganate *Jimi* Campaign | Heavenly Khaganate Protectorate Treaty |
-| **768** | Iron Crown of Lombardy Expedition | Coronation with the Iron Crown |
-| **1204** | Reconquest of the Queen of Cities | Restoration of Constantinople Treaty |
-| **1204** | Great Khan's Southern War Against Jin | Submission of Yanyun & Hebei Treaty |
-| **1444 / 1453** | Reconquest of Rumelia | Restoration of Roman Rumelia |
-| **1644** | Decisive War for Jiangnan | Settlement of Jiangnan Treaty |
-| **1776** | Catherine's *Greek Plan* | Black Sea & Rumelia Partition Treaty |
-| **1821** | *Megali Idea*: Two Continents & Five Seas | Greater Greece Restoration Treaty |
+| **532** | Expedition for Roman Spania | Establish the Province of Spania |
+| **532** | Contested Eastern Limes | Settlement of the Eastern Limes |
+| **361** | March on Ctesiphon | Treaty of the Tigris & Armenia |
+| **395** | Reunite the Twin Purples | Proclamation of the Sole Augustus |
+| **476** | Imperial Mandate over Italy | Enforce the Patrician Mandate |
+| **632** | The Great Fath | Capitulation of the Great Fath |
+| **632** | Mandate of the Heavenly Qaghan | Submission to the Heavenly Qaghan |
+| **768** | Iron Crown of Lombardy | Assumption of the Iron Crown |
+| **1204** | Reclaim the Queen of Cities | Liberation of the Queen of Cities |
+| **1204** | Submission to the Great Khan | Capitulation of the Northern Passes |
+| **1444** | Liberation of Rumelia | Liberation of Roman Rumelia |
+| **1644** | Mandate of Jiangnan | Pacification of Jiangnan |
+| **1776** | The Greek Plan | Partition of Black Sea & Rumelia |
+| **1821** | The Megali Idea | Restoration of Two Continents & Five Seas |
 
 ---
 
-## 5. Great Mongol Empire Five-Khan Enfeoffment (1204–1368)
+## 5. The Great Mongol Empire (from 1204)
 
-Introduced in v53.0 and paired with authentic Mongol royal portraits in v56.0, the 1204 Great Mongol Empire (`MGE`) opens with a historical court (**Börte**, **Ögedei**, **Tolui**, **Shigi Qutuqu**) and the flagship **Great Ulus** situation, 3 decisive Mongol CBs, 25 cross-khan events, and **15 regional enfeoffments** spanning **12 custom sub-khanates (`M5A`–`M5L`)** plus the Golden Horde, Chagatai Ulus, and Ilkhanate.
+The 1204 start opens with the rise of the Great Mongol Empire. The Mongols have three casus belli of their own (*Heavenly Submission Grand Conquest*, *Kurultai Punitive Expedition* and *Tamma Frontier Expedition*), and conquered land can be granted to princes and commanders as subjects. There are five Mongol subject types:
 
-### Five Mongol Subject Archetypes
+| Subject type | Role |
+|---|---|
+| **Great regional khanate (ulus)** | The large khanates of Genghis Khan's heirs, such as the Golden Horde, the Chagatai Ulus and the Ilkhanate |
+| **Golden Lineage appanage** | Hereditary lands of princes of the royal family, which supply cavalry |
+| **Han hereditary warlords** | Northern Chinese commanders who provide grain, infantry and siege engineers |
+| **Darughachi-Supervised Kingdom** | Native dynasties under imperial overseers |
+| **Tamma Frontier Strike Command** | Garrison armies on the frontier |
 
-| Subject Type | Historical Role & Examples | Key Traits |
-|---|---|---|
-| **Great Regional Khanate Ulus** | Golden Horde of Jochi, Chagatai Ulus, House of Ögedei & Kaidu, Ilkhanate of Hulagu | Sovereign frontier war rights; honors Kurultai supremacy |
-| **Golden Lineage Wing Appanage** | Eastern Wing Otchigin Appanage, Koden Liangzhou Appanage | Hereditary princely fiefs supplying nomadic cavalry levies |
-| **Han Hereditary Warlord Myriarchy (*Shihu*)** | Zhending Shi Clan, Dongping Yan Clan | Sedentary North China grain taxes, infantry & siege engineers |
-| **Darughachi-Supervised Kingdom** | Dali Duan, Qocho Uyghur Idiqut, Sakya Lama Preceptor, Vladimir Baskak Grand Duchy, Goryeo | Native dynasty supervised by imperial census overseers |
-| **Tamma Frontier Strike Command** | Khorasan–Oxus, Anatolian Baiju, Liaoyang Eastern Expedition | Autonomous frontier armies built for deep raids & sieges |
+---
 
-### Five Bespoke Mongol Subject Interactions
+## 6. What Has Been Tested
 
-- **Summon Tamma and Appanage Cavalry Levy** (call elite horse archers to your capital host)
-- **Dispatch Imperial Darughachi Overseer** (tighten census control and tribute)
-- **Grant Golden Tiger Paiza Charter** (open Yam relay trade and boost loyalty)
-- **Demand Turghaq Hostages for the Keshig** (summon vassal heirs to the imperial guard to curb liberty desire)
-- **Abolish Shihu and Establish Branch Secretariat** (peacefully centralize loyal *Shihu* or wing appanages into direct rule)
+- **Confirmed at v50.0:** the North African expedition in 532 (target: the Vandals, landing at Gabès) created its subject and events without script errors. In an observed game the AI started the Italian expedition by 537.
+- **Not yet tested in game:** expeditions have not been retested in v140.1. The Ravenna event of 540, turning conquests into an exarchate, and player-led expeditions in 361, 1644 and 1821 have never been tested one by one. Please report problems as described in the [FAQ](FAQ-and-Troubleshooting-en).
 
 ---
 

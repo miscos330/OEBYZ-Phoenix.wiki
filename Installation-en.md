@@ -14,7 +14,7 @@ GitHub has archives for the main mod, Chronicles of All Eras (Fourth Rome and Th
 
 > v140.1 is **not** compatible with saves from earlier versions.
 >
-> From v48.0, The Fallen Eagle is part of Chronicles of All Eras (Fourth Rome joined in v40.0). If you subscribed to the old "The Fallen Eagle 361–768" (3845632550) or "1453 Fourth Rome" (3845210560), unsubscribe and do not enable them with v70.0.
+> From v48.0, The Fallen Eagle is part of Chronicles of All Eras (Fourth Rome joined in v40.0). If you subscribed to the old "The Fallen Eagle 361–768" (3845632550) or "1453 Fourth Rome" (3845210560), unsubscribe and do not enable them with the current version.
 
 ## Load order
 

@@ -1,87 +1,98 @@
-> Applies to **v70.0** (EU5 1.4.9) | [中文](常见问题与排查) | [English Home](Home-en)
+> Applies to **v140.1** (EU5 1.4.10) | [中文](常见问题与排查) | [English Home](Home-en)
 
 # FAQ and Troubleshooting
 
-Quick answers for installation, save compatibility, game rules, audio setup, and bug reporting.
-
 ---
 
-## 1. Installation, Saves & Load Order
+## 1. Installation, Saves and Load Order
 
-### Errors or crashes when loading an older save after updating?
+### Errors or crashes when loading an older save?
 
-Major releases (including v55.0 and v60.0) are **not compatible with saves from earlier versions**. Always start a new campaign after updating.
+v140.1 is **not compatible with saves from earlier versions**. Start a new campaign after updating.
 
 ### Do I need to subscribe to *Descriptions Expanded* separately?
 
-**No.** *Descriptions Expanded* (`3838927963`) is already built into the Project Phoenix main mod. Subscribing separately causes file conflicts. If you also use *Descriptions for Every Tile* or *Descriptions for Every Historical Character*, place them **above** the Project Phoenix main mod.
+**No.** It is built into the Project Phoenix main mod. If you also use *Descriptions for Every Tile* or *Every Historical Character*, place them **above** the main mod.
+
+### Can I use *Chronicles of All Eras* on its own?
+
+**No.** It requires the main mod and must be loaded below it. See [Installation and Load Order](Installation-en).
 
 ### Fourth Rome content isn't appearing?
 
-Check three things:
+1. Fourth Rome is part of ***Chronicles of All Eras*** (`3844848618`). Enable it together with the main mod, start on `1444-11-11` and pick **Byzantium**. The choice event appears on day 2.
+2. **Unsubscribe from the retired *1453 Fourth Rome* (`3845210560`).** Its old files overwrite newer content.
+3. If you chose to stay and fight at Constantinople in that event, you cannot sail west later in the same campaign.
+4. The lobby rule **Fourth Rome — Nova Elysia** currently has no effect, whichever option you pick.
 
-1. Fourth Rome has been merged into ***Chronicles of All Eras*** (`3844848618`) since v40.0. Make sure *Chronicles of All Eras* is enabled, start on `1444-11-11`, and pick **Byzantium** (wait for the Day-2 choice event).
-2. **Unsubscribe from the retired *1453 Fourth Rome* (`3845210560`) item.** Its old files will overwrite and break newer Fourth Rome content.
-3. Verify the lobby Game Rule **Fourth Rome — Nova Elysia** is not set to **Disabled**.
+### Where are the 361–768 starts?
 
-### Where did the Late Antiquity (361–768) start dates go?
-
-Since v48.0, all six Late Antique bookmarks live inside ***Chronicles of All Eras*** (`3844848618`). Click the **Late Antiquity** tab at the top of the bookmark bar. **Unsubscribe from the retired *The Fallen Eagle 361–768* (`3845632550`) item** and never enable both together.
+In ***Chronicles of All Eras***. 361, 395, 476 and 532 are under the **Late Antiquity** tab at the top of the start screen; 632 and 768 are under **Early & High Medieval**. **Unsubscribe from the retired *The Fallen Eagle 361–768* (`3845632550`)** and never enable both together.
 
 ### National Destinies errors or duplicate formables?
 
-You must choose **only one** setup:
+Choose **only one** setup:
 
-- **Deep Integration (`3845632867`)** by itself (already includes *National Destinies* + Chinese localization — do **not** enable the standalone mod or the Bridge), **OR**
-- Standalone Workshop *National Destinies* (`3668193813`) + **Compatibility Bridge (`3845632818`)** loaded below it.
+- **Deep Integration (`3845632867`)** by itself. It already includes *National Destinies* and its Chinese localization, so do **not** enable the original mod or the Bridge; **or**
+- the original Workshop *National Destinies* (`3668193813`) with the **Compatibility Bridge (`3845632818`)** below it.
 
-### Misaligned UI, missing buttons, or unit-panel glitches?
+### Misaligned UI or missing buttons?
 
 1. Place ***Glorp UI 1.4.10 Phoenix Edition*** (`3845632981`) at the **very bottom** of your playset.
-2. Make sure the original Workshop *Glorp UI* (`3601047146`) is **disabled**.
-3. Make sure you have **at most one** Map Beautification pack (A, B, or C) enabled.
+2. Disable the original Workshop *Glorp UI* (`3601047146`).
+3. Enable **at most one** Map Beautification pack (A, B or C).
 
 ---
 
-## 2. Gameplay, Dynamic Wars & Soundtrack
+## 2. Gameplay and Soundtrack
 
-### Why can't I select a nation directly on the bookmark screen?
+### How do I choose a nation?
 
-EU5 1.4.9 bookmarks only pick the start date. Select your era, enter the lobby, and click any nation directly on the map.
+Pick an era on the start screen, then pick any playable nation on the map.
 
-### How do I turn off or change "capturing a provincial capital flips the whole province"?
+### A situation never appears. Why?
 
-Open **Game Rules** in the pre-game lobby and locate **Dynamic Wars: Provincial Capital Instant Seizure**:
+Every situation has its own years and conditions. See [[局势总览]] (Chinese) for the years and the **`?`** button in the situation window for the conditions. Some alternate-history situations open only when a player leads a country involved.
 
-- **Provincial Capital Flip (Default):** Capturing an AI provincial capital immediately flips all enemy-owned tiles in that province, with warscore auto-capitulation against AI realms.
-- **Classic Single-Location Flip:** Dynamic expeditions transfer only the single occupied location.
-- **Disabled (Standard Peace Treaties):** Disables wartime instant flips altogether; all territory changes through standard peace treaties.
+### How do I change "capturing a provincial capital flips the whole province"?
 
-> **Human-Defender Protection:** Even at the default setting, when an AI attacker takes a **human player's** provincial capital, **only that single capital tile transfers** (never the whole province), and human players are **never** forced to surrender.
+Open the game rules before you start. The 1337 start uses **1337 Dynamic Wars: Provincial Capital Seizure**; the other starts use **Dynamic Wars: Provincial Capital Instant Seizure**. Both have the same options:
 
-### I enabled *Project Phoenix Soundtrack OST* (`3846593343`), why don't I hear new tracks?
+- **Provincial Capital Flip (Default):** taking an AI country's provincial capital can transfer the whole province, and an AI country that is clearly beaten can surrender early.
+- **Classic Single-Location Flip:** only the occupied location transfers.
+- **Disabled (Standard Peace Treaties):** land changes hands only in peace treaties.
 
-1. Open EU5 **Audio Settings** and set the music mode to **Dynamic - All**.
-2. Disable any other mod that overrides vanilla dynamic music playlists (for example, *EU4 Soundtrack for EU5*).
-3. New tracks do not list inside the in-game music player song list, but clicking **Next Track** cycles directly into the 60-track symphonic pool.
+> **Protection for players:** at the default setting, when an AI takes a **human player's** provincial capital, only that one location transfers, and players are never forced to surrender. There is one exception: between 1204 and 1368 the Great Mongol Empire takes the whole province. You can turn that off with the rule **Great Mongol Empire: Dynamic Blitzkrieg Seizure**.
 
-### Does the Soundtrack OST break multiplayer checksums?
+### I enabled the *Soundtrack OST* (`3846593343`). Why don't I hear new tracks?
 
-**No.** All OST files live strictly under `loading_screen/` and are 100% multiplayer checksum-safe.
+1. Set the music mode to **Dynamic - All** in the audio settings.
+2. Disable any other mod that changes the vanilla music playlists (for example, *EU4 Soundtrack for EU5*).
+3. New tracks are not listed in the in-game music player, but **Next Track** can switch to them.
 
-### Are the 6 alternate-history IF universes enabled by default?
+### Does the soundtrack change the multiplayer checksum?
 
-**No.** All six IF universes (*Austral-Song*, *Heirs of Ariq Böke*, *Eternal Zheng He*, *1307 Templars*, *1311 New Mali*, *1444 Granada Brazil*), the Late Antique IF routes (*Syagrius/Arthur* and *Peroz III*), and the 1821 *Bonapartist Empire of the Gulf* default to **OFF**. Enable any of them selectively in **Game Rules**.
+No. All its files are under `loading_screen/`, which does not count toward the checksum.
+
+### Are the alternate-history universes enabled by default?
+
+**No.** The six IF universes (*Austral-Song*, *Ariq Boke*, *New Mali*, *Templar Atlantic Exile*, *Al-Andalus Granada Exile in Brazil*, *Eternal Zheng He Armada*), the two classical routes (*Western Roman Lone-Star Revival* and *Peroz III*), the *Koxinga* route and the *New-World Bonapartist Exile* are **off** by default. Turn on the ones you want in the game rules.
 
 ---
 
-## 3. Bug Report Checklist
+## 3. Reporting a Bug
 
-Please open a report on [GitHub Issues](https://github.com/miscos330/OEBYZ-Phoenix/issues) or post in the Steam Workshop comments with all three items below:
+Report it in any of these places:
 
-1. **Mod version & playset load order** (a launcher screenshot of your active mod order is ideal).
-2. **Exact context:** the in-game date, country played, and the exact name of the window, situation, event, or decision involved.
-3. **Your `error.log`:** located at `Documents\Paradox Interactive\Europa Universalis V\logs\error.log`. **Copy this file before restarting EU5**, because every game launch overwrites the previous log.
+- the player QQ group **752680918** (Chinese): post `#bug` and one line about the problem;
+- [GitHub Issues](https://github.com/miscos330/OEBYZ-Phoenix/issues);
+- the Steam Workshop comments.
+
+Please include:
+
+1. **Mod version and load order.** A screenshot of your playset is ideal.
+2. **What happened:** the start, the in-game date, your country, and the name of the window, situation, event or decision.
+3. **Your `error.log`:** `Documents\Paradox Interactive\Europa Universalis V\logs\error.log`. **Copy it before you restart EU5**, because every launch overwrites it.
 
 ---
 

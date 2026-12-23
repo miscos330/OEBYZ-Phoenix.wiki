@@ -35,10 +35,10 @@ Place every enabled submod **below** the Project Phoenix main mod in the exact o
 
 ### Chronicles of All Eras (`3844848618`)
 
-Unified package with 18 starts spanning **361–1821** (Late Antiquity: 361, 395, 476, 532, 632, 768; Early and High Middle Ages: 867, 1066; Medieval to Early Modern: 1204, 1337, 1444, 1644, 1776, 1821; plus the What-If 768, 1204, 1444 and 1460 starts). Switch between both tabs at the top of the bookmark screen. Requires the Main Mod; load it below the Main Mod.
+One package with 18 starts from **361 to 1821**: 361, 395, 476, 532, 632, 768, 867, 1066, 1204, 1337, 1444, 1644, 1776 and 1821, plus the What-If 769, 1205, 1445 and 1460 starts. The start screen has five tabs: Late Antiquity, Early & High Medieval, Late Medieval, Modern Era and Alt-History. It requires the Main Mod, is loaded below it and does not work on its own.
 
-- CK3-style theater selection across 32 oil-painted regional bookmarks, custom dynastic ruler portraits, and 3D historical figures.
-- 355 era-calibrated country profiles, 492 pre-1337 advances, 9 historical religions (with v57.0 pantheons, holy sites, and Ecumenical Councils), 10 flagship chapter mission trees (v58.0), and 100% custom situation UI panels.
+- Country selection by theater with period paintings, custom ruler portraits, and 3D historical figures.
+- Country descriptions written for each start, historical religions, mission trees for each era, and custom situation windows.
 - Includes **Fourth Rome** (merged v40.0) and **The Fallen Eagle** (merged v48.0).
 
 See [Eras and Bookmarks](Eras-and-Bookmarks-en) and [Fourth Rome](Fourth-Rome-en).
@@ -104,34 +104,42 @@ Licensed adaptation of *Glorp UI* (`3601047146`) built specifically for EU5 1.4.
 
 Project Phoenix exposes a comprehensive suite of lobby **Game Rules** before starting a campaign:
 
-### Core 19 Main Mod Rules (`oe_game_rules.txt`)
+### All 27 Main Mod Rules
 
 1. **Historical & Alt-History Pace** — control event and alternate-history frequency.
 2. **Golden Horde Fragmentation** — tune the depth of the Great Troubles of Jochi.
 3. **AI Great Yuan Restoration Assist** — balance AI Yuan survival vs. Red Turban victory.
 4. **Rus' Player & AI Balance** — tune Muscovy/Novgorod pacing.
 5. **Silk Road Twin Phoenix Linkage** — toggle cross-Eurasian Rome–East Asia synergy.
-6. **Classical Roman Praetorian Prefectures** — toggle Late Roman prefecture administration.
-7. **Theme Fiscal Depth** — adjust Byzantine Theme economy complexity.
+6. **Classical Roman Praetorian Prefectures** — currently has no effect.
+7. **Theme Fiscal Depth** — currently has no effect.
 8. **Quick Navigation Bar Default** — show or hide the Phoenix Command Dock at start.
 9. **Imperial Entropy Anti-Snowball Engine** — tune late-game overextension pressure.
 10. **12-Major Dynamic Anti-Hegemon AI** — adjust coalition counter-balancing among great powers.
 11. **Alliance Expiry Guarantee Downgrade** — toggle vanilla alliance-to-guarantee behavior.
 12. **Dynamic Institution Origins & Eurasian Catalysis** — allow non-European institution cradles.
-13. **Fourth Rome — Nova Elysia** — configure Exodus trigger mode (requires *Chronicles of All Eras*).
+13. **Fourth Rome — Nova Elysia** — currently has no effect; see [Fourth Rome](Fourth-Rome-en) for how to start.
 14. **Historic Crises (Little Ice Age & Silver Tide)** — set 16th–17th-century global crisis intensity.
 15. **Early Modern Epidemics (Levantine Plague & Camp Fever)** — tune regional outbreaks.
 16. **Observer Yearly Data Export (Testing)** — diagnostic telemetry for automated testing.
 17. **Four New Theatres (Persia, India, Japan and Korea, Western Europe)** — configure regional arc depth.
 18. **Eurasian Concert, Epic AI Personalities & Contextual Music** — tune grand-campaign diplomacy and AI personalities.
 19. **Cultural Assimilation & Religious Conversion Pace** — set cultural and religious conversion tempo.
+20. **Challenge & Anti-Blob Mode** — three difficulty levels against runaway growth.
+21. **Dynamic Historical Toponyms** — rename cities when they change hands.
+22. **Alt-History Scale** — how freely alternate-history paths open.
+23. **Historical Easter Eggs** — allow or hide playful extras.
+24. **Endgame Crisis & Boss** — late-game challenge, off by default.
+25. **World Megaprojects & Great Persons** — wonders and historical figures.
+26. **Dynastic Ruler Portraits** — period clothing for rulers.
+27. **1337 Dynamic Wars: Provincial Capital Seizure** — what happens when a provincial capital falls in the 1337 start.
 
-### Additional Feature & Chronicles Rules
+### Chronicles Rules
 
-- **Dynamic Wars: Provincial Capital Instant Seizure** (`oe_v55_gr_main_dynamic_province_seizure` / `oe_v55_gr_dynamic_province_seizure`): Default *Provincial Capital Flip*; switchable to *Classic Single-Location Flip* or *Disabled*.
-- **Dynamic Historical Toponyms** (`oe_rule_v495_dynamic_toponyms`): Toggle dynamic Greek & multi-civilization city renaming.
-- **v49 Hub Rules:** *Alt-History Scale*, *Historical Easter Eggs*, *Endgame Crisis & Boss*, *World Megaprojects & Great Persons*, and *Dynastic Ruler Portraits*.
-- **Chronicles Opt-In IF Universe Rules (Default OFF):** *Austral-Song*, *Heirs of Ariq Böke*, *Eternal Zheng He*, *1307 Templar Exile*, *1311 New Mali*, *1444 Granada Brazil*, *Classical Last Eagles (Syagrius/Arthur)*, *Peroz III Tang Persian Protectorate*, and *1821 Bonapartist Empire of the Gulf*.
+- **Dynamic Wars: Provincial Capital Instant Seizure:** the same choice for the other starts. Default *Provincial Capital Flip*; also *Classic Single-Location Flip* and *Disabled*.
+- **Mongol conquest rules** for the 1204 start, including *Great Mongol Empire: Dynamic Blitzkrieg Seizure*.
+- **Phoenix Alt-History Director:** how the four What-If starts and other alternate paths branch.
+- **Alternate-history realms (off by default):** *Austral-Song*, *Ariq Boke*, *New Mali*, *Templar Atlantic Exile*, *Al-Andalus Granada Exile in Brazil*, *Eternal Zheng He Armada*, *Western Roman Lone-Star Revival*, *Peroz III*, *Koxinga* and *New-World Bonapartist Exile*.
 
 ---
 

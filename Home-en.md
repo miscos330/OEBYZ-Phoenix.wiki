@@ -4,7 +4,7 @@
 
 # Project Phoenix (OEBYZ) Wiki
 
-Project Phoenix is an Eastern Roman and pan-Eurasian overhaul for *Europa Universalis V*. Centered on the Eastern Roman Empire of 1337, it rebuilds its themes, praetorian prefectures, Senate, imperial authority, and subject systems, while adding situations, missions, decisions, and historical events across Eurasia. The optional ***Chronicles of All Eras*** submod expands the game to **12 start dates from 361 to 1821**.
+Project Phoenix is an Eastern Roman and pan-Eurasian overhaul for *Europa Universalis V*. Centered on the Eastern Roman Empire of 1337, it rebuilds its themes, praetorian prefectures, Senate, imperial authority, and subject systems, while adding situations, missions, decisions, and historical events across Eurasia. The optional ***Chronicles of All Eras*** submod, used together with the main mod, expands the game to **18 start dates from 361 to 1821**, including four What-If starts.
 
 ![The 1337 start](images/g02_02_bookmark_1337.jpg)
 
@@ -13,7 +13,7 @@ Project Phoenix is an Eastern Roman and pan-Eurasian overhaul for *Europa Univer
 | I want to... | Read |
 |---|---|
 | Install the mod & set load order | [Installation and Load Order](Installation-en) |
-| Browse all 12 eras & bookmarks (361–1821) | [Eras and Bookmarks](Eras-and-Bookmarks-en) |
+| Browse all 18 starts (361–1821) | [Eras and Bookmarks](Eras-and-Bookmarks-en) |
 | Play Eastern Rome (1337, 1204, 532) | [Playing Eastern Rome](Playing-Eastern-Rome-en) |
 | Sail west & found the Fourth Rome (1444) | [Fourth Rome](Fourth-Rome-en) |
 | Launch Conqueror Expeditions, 532 Reconquest & Decisive Wars | [Conqueror Expeditions and Decisive Wars](Conqueror-Expeditions-and-Decisive-Wars-en) |
@@ -32,7 +32,7 @@ Additional reference tables (currently in Chinese): [[古典晚期开局]] / [[�
 
 ## Current Version
 
-- **Version:** v140.1
+- **Version:** v140.1, released 2026-12-19
 - **Game:** EU5 1.4.* (1.4.10)
 - **Languages:** English and Simplified Chinese (100% bilingual UI & localization)
 - **Chronicles of All Eras:** 18 starts (Late Antiquity 361/395/476/532, the Middle Ages, the modern era and the Alt-History IF worlds), with Fourth Rome and The Fallen Eagle built in; unsubscribe from the retired standalone *The Fallen Eagle* (`3845632550`) and *1453 Fourth Rome* (`3845210560`) items.

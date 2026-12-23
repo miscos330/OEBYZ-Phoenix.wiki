@@ -20,7 +20,19 @@ The following works are integrated into the Project Phoenix series with formal p
 | **National Destinies** & Chinese Localization | [3668193813](https://steamcommunity.com/sharedfiles/filedetails/?id=3668193813) / [3744757513](https://steamcommunity.com/sharedfiles/filedetails/?id=3744757513) | *National Destinies Deep Integration* submod | Formal permission |
 | **Glorp UI** | [3601047146](https://steamcommunity.com/sharedfiles/filedetails/?id=3601047146) | *Glorp UI 1.4.10 Phoenix Edition* submod | Formal permission |
 
-Full permission records, manifests, and SHA-256 provenance ledgers are kept in the repository's [`third_party/`](https://github.com/miscos330/OEBYZ-Phoenix/tree/main/third_party) directory.
+### Other Art Sources
+
+These icons and illustrations come from *Crusader Kings III* and *Europa Universalis IV* mods. The numbers follow the source lists in the repository.
+
+| Source Mod | Workshop ID | Usage in Project Phoenix |
+|---|---|---|
+| **Medieval Arts** (CK3) | [2452585382](https://steamcommunity.com/sharedfiles/filedetails/?id=2452585382) | 14 landmark building icons |
+| **Cities of Wonder 3** (CK3) | [2901477267](https://steamcommunity.com/sharedfiles/filedetails/?id=2901477267) | 13 monument building icons |
+| **RICE — Regional Immersion & Cultural Enrichment** (CK3) | [2273832430](https://steamcommunity.com/sharedfiles/filedetails/?id=2273832430) | 4 Eastern Mediterranean event illustrations |
+| **Great Ming 200 Provinces** (EU4) | [2187691560](https://steamcommunity.com/sharedfiles/filedetails/?id=2187691560) | 7 academy and temple icons |
+| **Eastern Roman Great Projects** (CK3) | [3655093103](https://steamcommunity.com/sharedfiles/filedetails/?id=3655093103) | 21 project illustrations and 1 beacon icon |
+
+Permission records, manifests, and SHA-256 provenance ledgers are kept in the repository's [`third_party/`](https://github.com/miscos330/OEBYZ-Phoenix/tree/main/third_party) directory.
 
 ---
 
