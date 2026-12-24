@@ -1,4 +1,4 @@
-> Applies to **v140.1** (EU5 1.4.10) | [中文](东罗马玩法) | [English Home](Home-en)
+> Applies to **v140.2** (EU5 1.4.10) | [中文](东罗马玩法) | [English Home](Home-en)
 
 # Playing Eastern Rome
 

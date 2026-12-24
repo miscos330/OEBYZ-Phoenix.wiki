@@ -1,4 +1,4 @@
-> Applies to **v140.1** (EU5 1.4.10) | [中文](常见问题与排查) | [English Home](Home-en)
+> Applies to **v140.2** (EU5 1.4.10) | [中文](常见问题与排查) | [English Home](Home-en)
 
 # FAQ and Troubleshooting
 
@@ -8,7 +8,7 @@
 
 ### Errors or crashes when loading an older save?
 
-v140.1 is **not compatible with saves from earlier versions**. Start a new campaign after updating.
+v140.2 is **not compatible with saves from earlier versions**. Start a new campaign after updating.
 
 ### Do I need to subscribe to *Descriptions Expanded* separately?
 
