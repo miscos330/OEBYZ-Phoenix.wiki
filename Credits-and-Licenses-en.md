@@ -1,4 +1,4 @@
-> Applies to **v70.0** (EU5 1.4.9) | [中文](致谢与许可) | [English Home](Home-en)
+> Applies to **v140.3** (EU5 1.4.10) | [中文](致谢与许可) | [English Home](Home-en)
 
 # Credits and Licenses
 
@@ -22,15 +22,11 @@ The following works are integrated into the Project Phoenix series with formal p
 
 ### Other Art Sources
 
-These icons and illustrations come from *Crusader Kings III* and *Europa Universalis IV* mods. The numbers follow the source lists in the repository.
+These four illustrations come from a *Crusader Kings III* mod and are used with credit as its page asks.
 
 | Source Mod | Workshop ID | Usage in Project Phoenix |
 |---|---|---|
-| **Medieval Arts** (CK3) | [2452585382](https://steamcommunity.com/sharedfiles/filedetails/?id=2452585382) | 14 landmark building icons |
-| **Cities of Wonder 3** (CK3) | [2901477267](https://steamcommunity.com/sharedfiles/filedetails/?id=2901477267) | 13 monument building icons |
 | **RICE — Regional Immersion & Cultural Enrichment** (CK3) | [2273832430](https://steamcommunity.com/sharedfiles/filedetails/?id=2273832430) | 4 Eastern Mediterranean event illustrations |
-| **Great Ming 200 Provinces** (EU4) | [2187691560](https://steamcommunity.com/sharedfiles/filedetails/?id=2187691560) | 7 academy and temple icons |
-| **Eastern Roman Great Projects** (CK3) | [3655093103](https://steamcommunity.com/sharedfiles/filedetails/?id=3655093103) | 21 project illustrations and 1 beacon icon |
 
 Permission records, manifests, and SHA-256 provenance ledgers are kept in the repository's [`third_party/`](https://github.com/miscos330/OEBYZ-Phoenix/tree/main/third_party) directory.
 
@@ -56,7 +52,7 @@ The complete per-track attribution and SHA-256 register is bundled inside the OS
 
 Our sincere thanks to the communities and projects whose historical designs inspired parts of Project Phoenix:
 
-*Third Odyssey*, *Praecepta Militaria*, *ERGP*, *Orbis Romanus*, *Basileia Romaion: 1337*, *The Reich*, *Rise of the British Empire*, *Refined Colonization*, *Manchu-Qing Flavour*, *Flavorium Universalis*, *MEIOU and Taxes*, and *Celestial Empire Expansion*.
+*Third Odyssey*, *Praecepta Militaria*, *ERGP*, *Orbis Romanus*, *Basileia Romaion: 1337*, *The Reich*, *Rise of the British Empire*, *Refined Colonization*, *Manchu-Qing Flavour*, *Great Ming 200 Provinces*, *Flavorium Universalis*, *MEIOU and Taxes*, and *Celestial Empire Expansion*.
 
 ---
 

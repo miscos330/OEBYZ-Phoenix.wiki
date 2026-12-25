@@ -1,4 +1,4 @@
-> Applies to **v140.2** (EU5 1.4.10) | [中文](剧本与纪元) | [English Home](Home-en)
+> Applies to **v140.3** (EU5 1.4.10) | [中文](剧本与纪元) | [English Home](Home-en)
 
 # Eras and Bookmarks (361–1821)
 
@@ -12,7 +12,7 @@ With *Chronicles of All Eras* enabled, the start screen has five tabs:
 | Early & High Medieval · 632–1066 | 632, 768, 867, 1066 |
 | Late Medieval · 1204–1444 | 1204, 1337, 1444 |
 | Modern Era · 1644–1821 | 1644, 1776, 1821 |
-| Alt-History · IF Universe | 1460, 769, 1205, 1445; see [架空剧本](架空剧本) (Chinese) |
+| Alt-History · IF Universe | 1460, 769, 1205, 1445 (Ocean-Going Ming & the Sunset Shore); see [架空剧本](架空剧本) (Chinese) |
 
 Pick an era first, then pick any playable nation on the map.
 
@@ -62,10 +62,10 @@ The 1821 start runs until 31 December 1871. All other starts end on 31 December 
 ### Main situations by start
 
 - **1204:** the struggle for the Roman succession between Nicaea, Trebizond, Epirus and the Latin Empire; the rise of the Great Mongol Empire; the Caucasus and Khwarazm; Western Europe in the age of the Reconquista and Magna Carta.
-- **1444:** the Renaissance order after Varna; the Tumu crisis and the Italian balance of power; the siege of Constantinople. Alternate-history paths cover Granada, Samarkand, Zheng He's fleet, Moscow and Constantinople, and a Mamluk Suez canal. By default these open only when a player leads a country involved.
+- **1444:** the Renaissance order after Varna; the Oirat storm and the Nine Garrisons, with the Tumu crisis told by a chain of events from about 1449 to 1457 (not yet tested in game); the siege of Constantinople (from 1451). Alternate-history paths cover Granada, Samarkand, Zheng He's fleet, Moscow and Constantinople, and a Mamluk Suez canal. By default these open only when a player leads a country involved.
 - **1644:** the Jiashen crisis starts at once. When it ends (by 1650 at the latest), the Southern Ming and the Three Feudatories follow. Also the Anglo-Dutch rivalry, and Louis XIV from 1660.
 - **1776:** the war across the Atlantic, the struggle for India and Qianlong's campaigns. The French Revolution and the coalition wars follow from 1789. With a player involved: an Atlantic federation, Qianlong's crossroads and Catherine's Greek Plan.
-- **1821:** the Concert of Europe and the national movements, and the Latin American wars of independence. With a player involved: the Megali Idea and Muhammad Ali's Egypt. An optional path brings Napoleon back from St. Helena. The revolutions of 1848 and the national reforms follow from 1845.
+- **1821:** the Concert of Europe and the national movements, and the Latin American wars of independence. With a player involved: the Megali Idea and Muhammad Ali's Egypt. An optional path brings Napoleon back from St. Helena. The revolutions of 1848 and the national reforms follow from 1848.
 
 The full list with years is in [[局势总览]] (Chinese). Conditions are shown in game under the **`?`** button of each situation window.
 

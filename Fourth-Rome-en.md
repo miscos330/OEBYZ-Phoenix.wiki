@@ -1,4 +1,4 @@
-> Applies to **v140.2** (EU5 1.4.10) | [中文](第四罗马) | [English Home](Home-en)
+> Applies to **v140.3** (EU5 1.4.10) | [中文](第四罗马) | [English Home](Home-en)
 
 # Fourth Rome: Exodus to the New World
 
@@ -19,7 +19,11 @@ Play **Byzantium** in the `1444-11-11` start. On **day 2** an event asks you to 
 | **Stand & Fight at Constantinople! (1444 Varna Comeback)** | You stay in the Old World with a 15-year bonus to defense, morale and manpower. The crossing is then closed for this campaign. |
 | **Launch the Fourth Rome Atlantic Exodus! (Sail West to Nova Elysia)** | Act I begins. |
 
-In v140.2 only a human player can take the western path. An AI-led Byzantium always stays.
+In v140.3 only a human player can take the western path. An AI-led Byzantium always stays.
+
+### The 1460 What-If start
+
+Play **Byzantium** in the `1460-05-29` start. The event **Beacon of the Fourth Rome** asks on the first day whether you sail west or stay. The Ottomans, Venice, Genoa, Castile, Portugal, Aragon, Hungary, Poland, Albania, Trebizond, the Knights and the Papal States get the same event with their own text and choices; other countries do not get it. Only day one of this start was checked in game.
 
 ### Decisions
 
