@@ -1,4 +1,4 @@
-> Applies to **v140.3** (EU5 1.4.10) | [中文](征服者远征与历史决战) | [English Home](Home-en)
+> Applies to **v140.4** (EU5 1.4.10) | [中文](征服者远征与历史决战) | [English Home](Home-en)
 
 # Conqueror Expeditions and Decisive Wars
 
@@ -109,7 +109,7 @@ The 1204 start opens with the rise of the Great Mongol Empire. The Mongols have 
 ## 6. What Has Been Tested
 
 - **Confirmed at v50.0:** the North African expedition in 532 (target: the Vandals, landing at Gabès) created its subject and events without script errors. In an observed game the AI started the Italian expedition by 537.
-- **Not yet tested in game:** expeditions have not been retested in v140.3. The Ravenna event of 540, turning conquests into an exarchate, and player-led expeditions in 361, 1644 and 1821 have never been tested one by one. Please report problems as described in the [FAQ](FAQ-and-Troubleshooting-en).
+- **Not yet tested in game:** expeditions have not been retested in v140.4. The Ravenna event of 540, turning conquests into an exarchate, and player-led expeditions in 361, 1644 and 1821 have never been tested one by one. Please report problems as described in the [FAQ](FAQ-and-Troubleshooting-en).
 
 ---
 

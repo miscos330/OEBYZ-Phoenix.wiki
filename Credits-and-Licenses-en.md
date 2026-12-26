@@ -1,4 +1,4 @@
-> Applies to **v140.3** (EU5 1.4.10) | [中文](致谢与许可) | [English Home](Home-en)
+> Applies to **v140.4** (EU5 1.4.10) | [中文](致谢与许可) | [English Home](Home-en)
 
 # Credits and Licenses
 

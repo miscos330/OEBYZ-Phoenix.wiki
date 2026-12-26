@@ -1,4 +1,4 @@
-> Applies to **v140.3** (EU5 1.4.10) | [中文](剧本与纪元) | [English Home](Home-en)
+> Applies to **v140.4** (EU5 1.4.10) | [中文](剧本与纪元) | [English Home](Home-en)
 
 # Eras and Bookmarks (361–1821)
 
@@ -65,7 +65,7 @@ The 1821 start runs until 31 December 1871. All other starts end on 31 December 
 - **1444:** the Renaissance order after Varna; the Oirat storm and the Nine Garrisons, with the Tumu crisis told by a chain of events from about 1449 to 1457 (not yet tested in game); the siege of Constantinople (from 1451). Alternate-history paths cover Granada, Samarkand, Zheng He's fleet, Moscow and Constantinople, and a Mamluk Suez canal. By default these open only when a player leads a country involved.
 - **1644:** the Jiashen crisis starts at once. When it ends (by 1650 at the latest), the Southern Ming and the Three Feudatories follow. Also the Anglo-Dutch rivalry, and Louis XIV from 1660.
 - **1776:** the war across the Atlantic, the struggle for India and Qianlong's campaigns. The French Revolution and the coalition wars follow from 1789. With a player involved: an Atlantic federation, Qianlong's crossroads and Catherine's Greek Plan.
-- **1821:** the Concert of Europe and the national movements, and the Latin American wars of independence. With a player involved: the Megali Idea and Muhammad Ali's Egypt. An optional path brings Napoleon back from St. Helena. The revolutions of 1848 and the national reforms follow from 1848.
+- **1821:** the Concert of Europe and the national movements, and the Latin American wars of independence. With a player involved: the Megali Idea and Muhammad Ali's Egypt, which end undecided in 1836 if nothing has been settled by then. An optional path brings Napoleon back from St. Helena. The revolutions of 1848 and the national reforms follow from 1848.
 
 The full list with years is in [[局势总览]] (Chinese). Conditions are shown in game under the **`?`** button of each situation window.
 
